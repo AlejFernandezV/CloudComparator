@@ -1,0 +1,84 @@
+{
+  "category": "Management Tools",
+  "subcategory": "Cloud Deployment Templates/ Infra as Code",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS CloudFormation",
+          "ref": "https://aws.amazon.com/cloudformation/",
+          "icon": "Management-Tools_AWSCloudFormation.png"
+        },
+        {
+          "name": "AWS OpsWorks",
+          "ref": "https://aws.amazon.com/opsworks/",
+          "icon": "Arch_AWS-OpsWorks_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Resource Manager",
+          "ref": "https://azure.microsoft.com/features/resource-manager/",
+          "icon": "Resource Group.png"
+        },
+        {
+          "name": "Azure Building Blocks",
+          "ref": "https://azure.microsoft.com/resources/videos/azure-building-blocks-20-azbb/",
+          "icon": "Resource Group.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Resource Manager",
+          "ref": "https://cloud.google.com/resource-manager/",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Cloud Deployment Manager",
+          "ref": "https://cloud.google.com/deployment-manager/",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Schematics",
+          "ref": "https://cloud.ibm.com/docs/schematics?topic=schematics-about-schematics",
+          "icon": "schematics_icon.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Resource Manager",
+          "ref": "https://www.oracle.com/devops/resource-manager/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Resource Orchestration Service",
+          "ref": "https://www.alibabacloud.com/product/ros",
+          "icon": "ros.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Resource Formation Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/aos.html",
+          "icon": "rfs.png"
+        }
+      ]
+    }
+  ]
+}

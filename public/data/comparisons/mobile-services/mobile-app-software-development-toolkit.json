@@ -1,0 +1,69 @@
+{
+  "category": "Mobile Services",
+  "subcategory": "Mobile App Software Development Toolkit",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Mobile SDK",
+          "ref": null,
+          "icon": "SDKs_Android.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Mobile SDK",
+          "ref": null,
+          "icon": "Azure SDK.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Tools for Android Studio",
+          "ref": "https://cloud.google.com/android-studio/",
+          "icon": "Blue-Hexagon.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Visual Builder",
+          "ref": "https://www.oracle.com/application-development/visual-builder/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

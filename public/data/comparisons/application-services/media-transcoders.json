@@ -1,0 +1,154 @@
+{
+  "category": "Application Services",
+  "subcategory": "Media Transcoders",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Elemental MediaConnect",
+          "ref": "https://aws.amazon.com/mediaconnect/",
+          "icon": "Arch_AWS-Elemental-MediaConnect_64.png"
+        },
+        {
+          "name": "AWS Elemental MediaConvert",
+          "ref": "https://aws.amazon.com/mediaconvert/",
+          "icon": "Arch_AWS-Elemental-MediaConvert_64.png"
+        },
+        {
+          "name": "AWS Elemental MediaLive",
+          "ref": "https://aws.amazon.com/medialive/",
+          "icon": "Arch_AWS-Elemental-MediaLive_64.png"
+        },
+        {
+          "name": "AWS Elemental MediaPackage",
+          "ref": "https://aws.amazon.com/mediapackage/",
+          "icon": "Arch_AWS-Elemental-MediaPackage_64.png"
+        },
+        {
+          "name": "AWS Elemental MediaStore",
+          "ref": "https://aws.amazon.com/mediastore/",
+          "icon": "Arch_AWS-Elemental-MediaStore_64.png"
+        },
+        {
+          "name": "AWS Elemental MediaTailor",
+          "ref": "https://aws.amazon.com/MediaTailor/",
+          "icon": "Arch_AWS-Elemental-MediaTailor_64.png"
+        },
+        {
+          "name": "Amazon Kinesis Video Streams",
+          "ref": "https://aws.amazon.com/kinesis/video-streams/",
+          "icon": "Arch_Amazon-Interactive-Video-Service_64.png"
+        },
+        {
+          "name": "AWS Elemental Live",
+          "ref": "https://aws.amazon.com/elemental-live/",
+          "icon": "Arch_AWS-Elemental-Live_64.png"
+        },
+        {
+          "name": "AWS Elemental Server",
+          "ref": "https://aws.amazon.com/elemental-server/",
+          "icon": "Arch_AWS-Elemental-Server_64.png"
+        },
+        {
+          "name": "AWS Elemental Conductor",
+          "ref": "https://aws.amazon.com/elemental-conductor/",
+          "icon": "Arch_AWS-Elemental-Conductor_64.png"
+        },
+        {
+          "name": "AWS Elemental Link",
+          "ref": "https://aws.amazon.com/medialive/features/link/",
+          "icon": "Arch_AWS-Elemental-Link_64.png"
+        },
+        {
+          "name": "AWS Elemental Delta",
+          "ref": "https://aws.amazon.com/elemental-delta/",
+          "icon": "Arch_AWS-Elemental-Delta_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Media Services",
+          "ref": "https://azure.microsoft.com/services/media-services",
+          "icon": "Azure Media Services.png"
+        },
+        {
+          "name": "Live On Demand Streaming",
+          "ref": null,
+          "icon": "Azure Media Services.png"
+        },
+        {
+          "name": "Azure Media Player",
+          "ref": null,
+          "icon": "Azure Media Services.png"
+        },
+        {
+          "name": "Content Protection",
+          "ref": null,
+          "icon": "Azure Media Services.png"
+        },
+        {
+          "name": "Media Analytics",
+          "ref": null,
+          "icon": "Azure Media Services.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Transcoder API",
+          "ref": "https://cloud.google.com/transcoder",
+          "icon": "Google-Cloud-Platform.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Digital Transcoding",
+          "ref": null,
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "ApsaraVideo Live",
+          "ref": "https://www.alibabacloud.com/product/apsaravideo-for-live",
+          "icon": "video.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Media Processing Center",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/mpc.html",
+          "icon": "mpc.png"
+        },
+        {
+          "name": "Video on Demand",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/vod.html",
+          "icon": "vod.png"
+        },
+        {
+          "name": "Live",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/live.html",
+          "icon": "live.png"
+        }
+      ]
+    }
+  ]
+}

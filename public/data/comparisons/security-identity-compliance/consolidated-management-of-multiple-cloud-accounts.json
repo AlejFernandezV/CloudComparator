@@ -1,0 +1,84 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Consolidated Management of Multiple Cloud Accounts",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Organizations",
+          "ref": "https://aws.amazon.com/organizations/",
+          "icon": "Arch_AWS-Organizations_64.png"
+        },
+        {
+          "name": "AWS Control Tower",
+          "ref": "https://aws.amazon.com/controltower/",
+          "icon": "Arch_AWS-Control-Tower_64.png"
+        },
+        {
+          "name": "AWS Resource Access Manager",
+          "ref": "https://aws.amazon.com/ram/",
+          "icon": "Arch_AWS-Resource-Access-Manager_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Management Groups",
+          "ref": "https://docs.microsoft.com/azure/azure-resource-manager/management-groups-overview",
+          "icon": "Azure%20Management%20Portal.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Resource Group",
+          "ref": "https://cloud.ibm.com/docs/overview?topic=overview-whatis-rgs",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Enterprise",
+          "ref": "https://cloud.ibm.com/enterprise",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Resource Access Manager",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ram.html",
+          "icon": "costMgmt.png"
+        }
+      ]
+    }
+  ]
+}

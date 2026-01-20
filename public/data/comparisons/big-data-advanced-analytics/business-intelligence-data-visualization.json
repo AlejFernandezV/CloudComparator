@@ -1,0 +1,89 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Business Intelligence & Data Visualization",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon QuickSight",
+          "ref": "https://quicksight.aws/",
+          "icon": "Analytics_AmazonQuickSight.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "PowerBI",
+          "ref": "https://powerbi.microsoft.com/",
+          "icon": "Power BI Embedded.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Data Studio",
+          "ref": "https://cloud.google.com/data-studio/",
+          "icon": "Data-Studio.png"
+        },
+        {
+          "name": "Looker",
+          "ref": "https://cloud.google.com/looker",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Watson studio",
+          "ref": "https://dataplatform.cloud.ibm.com/docs/content/?context=wdp",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Watson Query",
+          "ref": "https://cloud.ibm.com/catalog/services/watson-query",
+          "icon": "data-virtualization.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Analytics Cloud",
+          "ref": "https://www.oracle.com/business-analytics/analytics-cloud.html",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Data Visualization Cloud Service",
+          "ref": "https://docs.oracle.com/en/cloud/paas/data-visualization-cloud/index.html",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Business Intelligence Cloud Service",
+          "ref": "https://docs.oracle.com/en/cloud/paas/bi-cloud/index.html",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Data IDE",
+          "ref": "https://www.alibabacloud.com/product/ide",
+          "icon": "IDE.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Lake Visualization",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dlv.html",
+          "icon": "DLV.png"
+        }
+      ]
+    }
+  ]
+}

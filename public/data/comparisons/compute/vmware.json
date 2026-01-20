@@ -1,0 +1,84 @@
+{
+  "category": "Compute",
+  "subcategory": "VMware",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "VMC on AWS",
+          "ref": "https://aws.amazon.com/vmware/",
+          "icon": "Arch_VMware-Cloud-on-AWS_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure VMware Solution",
+          "ref": "https://azure.microsoft.com/services/azure-vmware/",
+          "icon": "Azure Virtual Machine.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Cloud VMware Engine",
+          "ref": "https://cloud.google.com/vmware-engine",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "VMware Solutions Shared",
+          "ref": "https://cloud.ibm.com/infrastructure/vmware-solutions/console",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "VMware Solutions Dedicated",
+          "ref": "https://cloud.ibm.com/infrastructure/vmware-solutions/console",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "VMware Regulated Workloads",
+          "ref": "https://cloud.ibm.com/infrastructure/vmware-solutions/console",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "VMware Solutions Dedicated - Security & Compliance Readiness Bundle",
+          "ref": "https://cloud.ibm.com/infrastructure/vmware-solutions/console",
+          "icon": "virtual-server.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud VMWare Solution",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/VMware/Concepts/ocvsoverview.htm",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

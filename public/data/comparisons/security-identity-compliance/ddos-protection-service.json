@@ -1,0 +1,69 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "DDos Protection Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Shield",
+          "ref": "https://aws.amazon.com/shield/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure DDoS Protection",
+          "ref": "https://azure.microsoft.com/services/ddos-protection/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Armor (Beta)",
+          "ref": "https://cloud.google.com/armor/",
+          "icon": "Google-Cloud-Platform.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Internet Services",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/cis?topic=cis-about-ibm-cloud-internet-services-cis",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle DDoS Protection",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/EdgeServices/overview.htm",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "DDOS Pro and Basic",
+          "ref": "https://www.alibabacloud.com/product/ddos-pro",
+          "icon": "ddos.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Advanced Anti-DDoS",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/aad.html",
+          "icon": "Anti-DDoS.png"
+        }
+      ]
+    }
+  ]
+}

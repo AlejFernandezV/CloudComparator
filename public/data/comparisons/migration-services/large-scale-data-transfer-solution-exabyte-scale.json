@@ -1,0 +1,69 @@
+{
+  "category": "Migration Services",
+  "subcategory": "Large Scale Data Transfer Solution (Exabyte Scale)",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Snowmobile",
+          "ref": "https://aws.amazon.com/snowmobile/",
+          "icon": "Storage-Content-Delivery_AWSImportExportSnowball.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Data Transfer Services",
+          "ref": "https://www.oracle.com/cloud/storage/data-transfer.html",
+          "icon": "storage.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

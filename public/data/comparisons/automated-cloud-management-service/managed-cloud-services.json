@@ -1,0 +1,74 @@
+{
+  "category": "Automated Cloud Management Service",
+  "subcategory": "Managed Cloud Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Managed Services",
+          "ref": "https://aws.amazon.com/managed-services/",
+          "icon": "Application-Services_AmazonAppStream.png"
+        },
+        {
+          "name": "AWS Cloud Map",
+          "ref": "https://aws.amazon.com/cloud-map/",
+          "icon": "Arch_AWS-Cloud-Map_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Operations Center",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/coc.html",
+          "icon": "coc.png"
+        }
+      ]
+    }
+  ]
+}

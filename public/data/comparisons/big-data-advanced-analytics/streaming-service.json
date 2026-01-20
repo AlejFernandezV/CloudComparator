@@ -1,0 +1,84 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Streaming Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Kinesis",
+          "ref": "https://aws.amazon.com/kinesis/streams/",
+          "icon": "Analytics_AmazonKinesis.png"
+        },
+        {
+          "name": "Amazon Kinesis Video Streams",
+          "ref": "https://aws.amazon.com/blogs/aws/amazon-kinesis-video-streams-serverless-video-ingestion-and-storage-for-vision-enabled-apps/",
+          "icon": "Analytics_AmazonKinesis.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Stream Analytics",
+          "ref": "https://azure.microsoft.com/services/stream-analytics/",
+          "icon": "Azure Stream Analytics.png"
+        },
+        {
+          "name": "Azure Event Hub",
+          "ref": "https://azure.microsoft.com/services/stream-analytics/",
+          "icon": "Azure Event Hubs.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Dataflow",
+          "ref": "https://cloud.google.com/dataflow/",
+          "icon": "Cloud-Dataflow.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Streaming Analytics",
+          "ref": "https://cloud.ibm.com/docs/services/StreamingAnalytics?topic=StreamingAnalytics-gettingstarted",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Event Streams",
+          "ref": "https://cloud.ibm.com/catalog/services/event-streams",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Streaming",
+          "ref": "https://www.oracle.com/cloud-native/streaming/",
+          "icon": "storage.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Stream Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cs.html",
+          "icon": "data.png"
+        }
+      ]
+    }
+  ]
+}

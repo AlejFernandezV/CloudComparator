@@ -1,0 +1,84 @@
+{
+  "category": "Migration Services",
+  "subcategory": "Database Migration Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Database Migration Service",
+          "ref": "https://aws.amazon.com/dms/",
+          "icon": "Database_AWSDatabaseMigrationService.png"
+        },
+        {
+          "name": "AWS Migration Hub",
+          "ref": "https://aws.amazon.com/migration-hub/",
+          "icon": "Arch_AWS-Migration-Hub_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Database Migration Service",
+          "ref": "https://azure.microsoft.com/en-us/services/database-migration/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Database Migration Service",
+          "ref": "https://cloud.google.com/database-migration",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Lift CLI",
+          "ref": "https://www.lift-cli.cloud.ibm.com/#docs",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "VPC+ Cloud Migration",
+          "ref": "https://cloud.ibm.com/catalog/services/vpc-cloud-migration",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Rackware RMM",
+          "ref": "https://cloud.ibm.com/catalog/content/Rackware-Golden-Template-1.11-06545490-596b-4133-8516-8425a11b3265-global",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Lift Services",
+          "ref": "https://www.oracle.com/cloud/cloud-lift/",
+          "icon": "storage.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Data Transmission Service",
+          "ref": "https://www.alibabacloud.com/product/data-transmission-service",
+          "icon": "dts.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Replication Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/drs.html",
+          "icon": "drs.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "Application Services",
+  "subcategory": "Queuing Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Simple Queue Service (SQS)",
+          "ref": "https://aws.amazon.com/sqs/",
+          "icon": "Arch_Amazon-Simple-Queue-Service_64.png"
+        },
+        {
+          "name": "Amazon MQ",
+          "ref": "https://aws.amazon.com/amazon-mq/",
+          "icon": "Arch_Amazon-MQ_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Web PubSub",
+          "ref": "https://azure.microsoft.com/en-us/services/web-pubsub/",
+          "icon": "Azure Service Bus Queues.png"
+        },
+        {
+          "name": "Queue Storage",
+          "ref": "https://azure.microsoft.com/en-us/services/storage/queues/",
+          "icon": "Azure Service Bus Queues.png"
+        },
+        {
+          "name": "Service Bus",
+          "ref": "https://azure.microsoft.com/en-us/products/service-bus/",
+          "icon": "Azure Service Bus.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Pub/Sub",
+          "ref": "https://cloud.google.com/pubsub",
+          "icon": "Cloud-PubSub.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Event Steams",
+          "ref": "https://cloud.ibm.com/docs/services/EventStreams/index.html#getting_started",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Messages for RabbitMQ",
+          "ref": "https://cloud.ibm.com/databases/messages-for-rabbitmq/create",
+          "icon": "rabbitmq.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Integration",
+          "ref": "https://cloud.oracle.com/integration",
+          "icon": "integration.png"
+        },
+        {
+          "name": "Messaging",
+          "ref": "https://cloud.oracle.com/messaging",
+          "icon": "messaging.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Message Queue",
+          "ref": "https://www.alibabacloud.com/product/mq?spm=a3c0i.11270126.209577.68.6c8668dctRiorX",
+          "icon": "API.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Distributed Message Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dms.html",
+          "icon": "dms.png"
+        },
+        {
+          "name": "Distributed Message Service for Kafka",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dmskafka.html",
+          "icon": "DMSforKafka.png"
+        },
+        {
+          "name": "Distributed Message Service for RabbitMQ",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/rabbitmq.html",
+          "icon": "dms.png"
+        },
+        {
+          "name": "Distributed Message Service for RocketMQ",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/rocketmq.html",
+          "icon": "dms.png"
+        }
+      ]
+    }
+  ]
+}

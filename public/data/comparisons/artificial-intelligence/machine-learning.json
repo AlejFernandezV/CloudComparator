@@ -1,0 +1,104 @@
+{
+  "category": "Artificial Intelligence",
+  "subcategory": "Machine Learning",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Machine Learning",
+          "ref": null,
+          "icon": "Analytics_AmazonMachineLearning.png"
+        },
+        {
+          "name": "Amazon Sage​Maker",
+          "ref": "https://aws.amazon.com/sagemaker/",
+          "icon": "Analytics_AmazonMachineLearning.png"
+        },
+        {
+          "name": "AWS Neuron",
+          "ref": "https://aws.amazon.com/machine-learning/neuron/",
+          "icon": "Arch_AWS-Neuron_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Machine Learning",
+          "ref": "https://studio.azureml.net/",
+          "icon": "Azure Machine Learning.png"
+        },
+        {
+          "name": "Azure Machine Learning Workbench",
+          "ref": "https://docs.microsoft.com/azure/machine-learning/preview/quickstart-installation",
+          "icon": "Azure Machine Learning.png"
+        },
+        {
+          "name": "Azure Machine Learning Model Management",
+          "ref": "https://docs.microsoft.com/azure/machine-learning/preview/model-management-overview",
+          "icon": "Azure Machine Learning.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud DataLab",
+          "ref": "https://cloud.google.com/datalab/",
+          "icon": "Cloud-Datalab.png"
+        },
+        {
+          "name": "Cloud AutoML",
+          "ref": "https://cloud.google.com/automl/",
+          "icon": "Cloud-Datalab.png"
+        },
+        {
+          "name": "Vertex AI",
+          "ref": "https://cloud.google.com/vertex-ai",
+          "icon": "Cloud-Machine-Learning.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Machine Learning",
+          "ref": "https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/ml-overview.html",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Watson OpenScale",
+          "ref": "https://cloud.ibm.com/catalog/services/watson-openscale",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Machine Learning",
+          "ref": "https://www.oracle.com/data-science/machine-learning/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Machine Learning Platform For AI",
+          "ref": "https://www.alibabacloud.com/product/machine-learning",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "ModelArts",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/modelarts.html",
+          "icon": "ModelArts.png"
+        }
+      ]
+    }
+  ]
+}

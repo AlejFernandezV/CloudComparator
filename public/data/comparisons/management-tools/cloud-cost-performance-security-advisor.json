@@ -1,0 +1,104 @@
+{
+  "category": "Management Tools",
+  "subcategory": "Cloud Cost / Performance / Security Advisor",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Trusted Advisor",
+          "ref": "https://aws.amazon.com/premiumsupport/trustedadvisor/",
+          "icon": "Arch_AWS-Trusted-Advisor_64.png"
+        },
+        {
+          "name": "AWS Well-Architected Tool",
+          "ref": "https://aws.amazon.com/well-architected-tool/",
+          "icon": "Arch_AWS-Well-Architected-Tool_64.png"
+        },
+        {
+          "name": "AWS Cost Management",
+          "ref": "https://aws.amazon.com/aws-cost-management/",
+          "icon": "Arch-Category_AWS-Cost-Management_64.png"
+        },
+        {
+          "name": "AWS Cost Explorer",
+          "ref": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/",
+          "icon": "Arch_AWS-Cost-Explorer_64.png"
+        },
+        {
+          "name": "AWS Compute Optimizer",
+          "ref": "https://aws.amazon.com/compute-optimizer/",
+          "icon": "Arch_AWS-Compute-Optimizer_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Advisor",
+          "ref": "https://azure.microsoft.com/services/advisor/",
+          "icon": "Azure Security Center.png"
+        },
+        {
+          "name": "Azure Cost Management",
+          "ref": "https://azure.microsoft.com/services/cost-management/",
+          "icon": "Azure Security Center.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Cloud Platform Security",
+          "ref": "https://cloud.google.com/security/",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Guard",
+          "ref": "https://www.oracle.com/security/cloud-security/cloud-guard/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Cloud Advisor",
+          "ref": "https://blogs.oracle.com/cloud-infrastructure/now-available-oracle-cloud-advisor",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cost Management",
+          "ref": "https://support.huaweicloud.com/intl/en-us/usermanual-cost/costcenter_0000001.html",
+          "icon": "costMgmt.png"
+        },
+        {
+          "name": "Optimization Advisor",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/oa.html",
+          "icon": "oa.png"
+        }
+      ]
+    }
+  ]
+}

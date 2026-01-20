@@ -1,0 +1,74 @@
+{
+  "category": "Database",
+  "subcategory": "In-Memory Data Store",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon ElastiCache",
+          "ref": "https://aws.amazon.com/elasticache/",
+          "icon": "Arch_Amazon-ElastiCache_64.png"
+        },
+        {
+          "name": "Amazon MemoryDB for Redis",
+          "ref": "https://aws.amazon.com/memorydb/",
+          "icon": "Arch_Amazon-MemoryDB-for-Redis_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Cache for Redis",
+          "ref": "https://azure.microsoft.com/en-us/services/cache/",
+          "icon": "Azure Cache including Redis.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud MemoryStore",
+          "ref": "https://cloud.google.com/memorystore/",
+          "icon": "Blue-Hexagon.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Databases for Redis",
+          "ref": "https://cloud.ibm.com/catalog/services/databases-for-redis",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "ApsaraDB for Redis",
+          "ref": "https://www.alibabacloud.com/product/apsaradb-for-redis",
+          "icon": "redis.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Distributed Cache Service for Redis",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dcs.html",
+          "icon": "databaseDCS.png"
+        }
+      ]
+    }
+  ]
+}

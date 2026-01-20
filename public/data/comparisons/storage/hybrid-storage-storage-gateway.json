@@ -1,0 +1,69 @@
+{
+  "category": "Storage",
+  "subcategory": "Hybrid Storage/Storage Gateway",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Storage Gateway",
+          "ref": "https://aws.amazon.com/storagegateway",
+          "icon": "Arch_AWS-Storage-Gateway_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Storsimple",
+          "ref": "https://azure.microsoft.com/services/storsimple/",
+          "icon": "Azure StorSimple.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Storage Gateway",
+          "ref": "https://www.oracle.com/cloud/storage/storage-gateway.html",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Hybrid Cloud Storage Array",
+          "ref": "https://www.alibabacloud.com/product/storage-array",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

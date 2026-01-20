@@ -1,0 +1,74 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Cloud Search",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon CloudSearch",
+          "ref": "https://aws.amazon.com/cloudsearch/",
+          "icon": "Application-Services_AmazonCloudSearch.png"
+        },
+        {
+          "name": "Amazon Elastic Search Service",
+          "ref": "https://aws.amazon.com/cloudsearch/",
+          "icon": "Application-Services_AmazonCloudSearch.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Search",
+          "ref": null,
+          "icon": "Azure Search.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Databases for Elasticsearch",
+          "ref": "https://cloud.ibm.com/catalog/services/databases-for-elasticsearch",
+          "icon": "elasticsearch.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Search Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/css.html",
+          "icon": "CSS.png"
+        }
+      ]
+    }
+  ]
+}

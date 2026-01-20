@@ -1,0 +1,69 @@
+{
+  "category": "Networking & Content Delivery",
+  "subcategory": "Virtual Networking",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon VPC",
+          "ref": "https://aws.amazon.com/vpc/",
+          "icon": "Networking_AmazonVPC.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure VNet",
+          "ref": "https://azure.microsoft.com/services/virtual-network/",
+          "icon": "Azure App Service - Web App (was Websites).png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Virtual Private Cloud",
+          "ref": "https://cloud.google.com/vpc",
+          "icon": "Cloud-Virtual-Network.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud VPC",
+          "ref": "https://cloud.ibm.com/docs/vpc?topic=vpc-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Virtual Cloud Network",
+          "ref": "https://cloud.oracle.com/networking",
+          "icon": "vcn.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Virtual Private Cloud",
+          "ref": "https://www.alibabacloud.com/product/vpc",
+          "icon": "vpc.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Virtual Private Cloud",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/vpc.html",
+          "icon": "vpc.png"
+        }
+      ]
+    }
+  ]
+}

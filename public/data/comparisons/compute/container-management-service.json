@@ -1,0 +1,109 @@
+{
+  "category": "Compute",
+  "subcategory": "Container Management Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Elastic Container Service (ECS)",
+          "ref": "https://aws.amazon.com/ecs/",
+          "icon": "Arch_Amazon-Elastic-Container-Service_64.png"
+        },
+        {
+          "name": "Amazon Elastic Kubernetes Service (EKS)",
+          "ref": "https://aws.amazon.com/eks/",
+          "icon": "Arch_Amazon-Elastic-Kubernetes-Service_64.png"
+        },
+        {
+          "name": "Red Hat Openshift on AWS",
+          "ref": "https://aws.amazon.com/rosa/",
+          "icon": "Arch_Red-Hat-OpenShift_64.png"
+        },
+        {
+          "name": "Bottlerocket",
+          "ref": "https://aws.amazon.com/bottlerocket/",
+          "icon": "Arch_Bottlerocket_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Kubernetes Service (AKS)",
+          "ref": "https://azure.microsoft.com/services/kubernetes-service/",
+          "icon": "Azure Kubernetes Service.png"
+        },
+        {
+          "name": "Azure Container Instances",
+          "ref": "https://azure.microsoft.com/services/container-instances/",
+          "icon": "Azure Container Service.png"
+        },
+        {
+          "name": "Azure Red Hat OpenShift",
+          "ref": "https://azure.microsoft.com/services/openshift/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Kubernetes Engine",
+          "ref": "https://cloud.google.com/kubernetes-engine/",
+          "icon": "Container-Engine.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Kubernetes Service",
+          "ref": "https://www.ibm.com/cloud/container-service",
+          "icon": "containerServiceIcon.svg"
+        },
+        {
+          "name": "Redhat Openshift Kubernetes Service",
+          "ref": "https://cloud.ibm.com/kubernetes/catalog/create?platformType=openshift",
+          "icon": "containerServiceIcon.svg"
+        },
+        {
+          "name": "IBM Cloud Code Engine",
+          "ref": "https://cloud.ibm.com/codeengine",
+          "icon": "codeEngineBright.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Container Engine for Kubernetes (OKE)",
+          "ref": "https://cloud.oracle.com/containers/kubernetes-engine",
+          "icon": "oke.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Container Service",
+          "ref": "https://www.alibabacloud.com/product/container-service",
+          "icon": "ContainerServi.png"
+        },
+        {
+          "name": "Container Service for Kubernetes",
+          "ref": "https://www.alibabacloud.com/product/kubernetes",
+          "icon": "ContainerServi.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Container Engine",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cce.html",
+          "icon": "cce.png"
+        }
+      ]
+    }
+  ]
+}

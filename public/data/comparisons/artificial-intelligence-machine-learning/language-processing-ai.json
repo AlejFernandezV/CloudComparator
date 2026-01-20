@@ -1,0 +1,134 @@
+{
+  "category": "Artificial Intelligence / Machine Learning",
+  "subcategory": "Language Processing AI",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Lex",
+          "ref": "https://aws.amazon.com/lex/",
+          "icon": "aws.png"
+        },
+        {
+          "name": "Amazon Comprehend",
+          "ref": "https://aws.amazon.com/comprehend/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "LUIS (Language Understanding Intelligent Service)",
+          "ref": "https://azure.microsoft.com/services/cognitive-services/language-understanding-intelligent-service/",
+          "icon": "Azure Cognative Services - luis_COLOR.png"
+        },
+        {
+          "name": "Azure Bot Service",
+          "ref": "https://azure.microsoft.com/services/bot-service/",
+          "icon": "Azure Cognative Services - Speech_COLOR.png"
+        },
+        {
+          "name": "Azure Text Analytics",
+          "ref": "https://docs.microsoft.com/azure/cognitive-services/language-service/",
+          "icon": "Azure Machine Learning.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Natural Language API",
+          "ref": "https://cloud.google.com/natural-language/",
+          "icon": "Natural-Language-API.png"
+        },
+        {
+          "name": "Cloud Text-to-Speech (Beta)",
+          "ref": "https://cloud.google.com/text-to-speech/",
+          "icon": "Natural-Language-API.png"
+        },
+        {
+          "name": "DialogFlow Enterprise Edition (Beta)",
+          "ref": "https://cloud.google.com/dialogflow-enterprise/",
+          "icon": "Natural-Language-API.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Natural Language Classifier",
+          "ref": "https://cloud.ibm.com/docs/services/natural-language-classifier?topic=natural-language-classifier-natural-language-classifier",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Language Translator",
+          "ref": "https://cloud.ibm.com/docs/services/language-translator?topic=language-translator-gettingstarted",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Watson Assistant",
+          "ref": "https://cloud.ibm.com/docs/services/assistant?topic=assistant-getting-started",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Watson Discovery",
+          "ref": "https://cloud.ibm.com/docs/services/discovery?topic=discovery-getting-started",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Watson Knowledge Studio",
+          "ref": "https://cloud.ibm.com/docs/services/watson-knowledge-studio?topic=watson-knowledge-studio-wks_tutintro",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": " Text to Speech",
+          "ref": "https://cloud.ibm.com/docs/services/text-to-speech?topic=text-to-speech-gettingStarted",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Personality Insights",
+          "ref": "https://cloud.ibm.com/docs/services/personality-insights?topic=personality-insights-gettingStarted",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Question Answering Bot",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cbsqa.html",
+          "icon": "cbsqa.png"
+        },
+        {
+          "name": "Optical Character Recognition",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ocr.html",
+          "icon": "tts.png"
+        },
+        {
+          "name": "Speech Interaction Service",
+          "ref": "https://support.huaweicloud.com/intl/en-us/sis/index.html",
+          "icon": "nlp.png"
+        }
+      ]
+    }
+  ]
+}

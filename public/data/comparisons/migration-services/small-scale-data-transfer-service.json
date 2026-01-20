@@ -1,0 +1,79 @@
+{
+  "category": "Migration Services",
+  "subcategory": "Small Scale Data Transfer Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Snowball",
+          "ref": "https://aws.amazon.com/snowball",
+          "icon": "Storage-Content-Delivery_AWSImportExportSnowball.png"
+        },
+        {
+          "name": "AWS Transfer Family",
+          "ref": "https://aws.amazon.com/aws-transfer-family/",
+          "icon": "Arch_AWS-Transfer-Family_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Import/Export",
+          "ref": "https://azure.microsoft.com/pricing/details/storage-import-export/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Storage Transfer Service",
+          "ref": "https://cloud.google.com/storage-transfer-service",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Data Transfer Service",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/DataTransferService?topic=DataTransferService-about",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Aspera High-speed Transfer",
+          "ref": "https://cloud.ibm.com/docs/services/cloud-object-storage?topic=cloud-object-storage-aspera",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Data Transfer Services - Hard Disk Import",
+          "ref": "https://www.oracle.com/cloud/storage/data-transfer.html",
+          "icon": "storage.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Data Migration",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cdm.html",
+          "icon": "cdm.png"
+        }
+      ]
+    }
+  ]
+}

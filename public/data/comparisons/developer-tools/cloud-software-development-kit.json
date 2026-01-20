@@ -1,0 +1,109 @@
+{
+  "category": "Developer Tools",
+  "subcategory": "Cloud Software Development Kit",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Tools & SDKs",
+          "ref": "https://aws.amazon.com/tools/",
+          "icon": "Arch_AWS-Tools-and-SDKs_64.png"
+        },
+        {
+          "name": "AWS Cloud Development Kit",
+          "ref": "https://aws.amazon.com/cdk/",
+          "icon": "Arch_AWS-Cloud-Development-Kit_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure SDK Visual Studio",
+          "ref": "https://www.visualstudio.com/team-services/",
+          "icon": "Azure SDK.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud SDK Cloud Tools for IntelliJ",
+          "ref": null,
+          "icon": "Cloud-Tools-for-PowerShell.png"
+        },
+        {
+          "name": "Cloud Tools for Android Studio",
+          "ref": null,
+          "icon": "Cloud-Tools-for-PowerShell.png"
+        },
+        {
+          "name": "Cloud Tools for Powershell",
+          "ref": null,
+          "icon": "Cloud-Tools-for-PowerShell.png"
+        },
+        {
+          "name": "Google Plugin for Eclipse",
+          "ref": null,
+          "icon": "Cloud-Tools-for-PowerShell.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Developer Tool",
+          "ref": "https://marketplace.visualstudio.com/items?itemName=IBM.ibm-developer",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Continuous Delivery",
+          "ref": "https://cloud.ibm.com/docs/services/ContinuousDelivery?topic=ContinuousDelivery-getting-started",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud API & SDK",
+          "ref": "https://cloud.ibm.com/docs?tab=api-docs",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle API Catalog",
+          "ref": "https://www.oracle.com/middleware/technologies/api-catalog.html",
+          "icon": "developer.png"
+        },
+        {
+          "name": "Toolkit for Eclipse",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/eclipsetoolkit.htm",
+          "icon": "developer.png"
+        },
+        {
+          "name": "Oracle Developer Tools for Visual Studio",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/visualstudio_intro.htm#Oracle_Developer_Tools_for_Visual_Studio",
+          "icon": "developer.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "HUAWEI CLOUD SDKs",
+          "ref": "https://developer.huaweicloud.com/intl/en-us/sdk?all",
+          "icon": "sdk.png"
+        }
+      ]
+    }
+  ]
+}

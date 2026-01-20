@@ -1,0 +1,99 @@
+{
+  "category": "Migration Services",
+  "subcategory": "Server Migration Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Server Migration Service",
+          "ref": "https://aws.amazon.com/server-migration-service/",
+          "icon": "aws.png"
+        },
+        {
+          "name": "AWS Application Migration Service",
+          "ref": "https://aws.amazon.com/application-migration-service/",
+          "icon": "Arch_CloudEndure-Migration_64.png"
+        },
+        {
+          "name": "AWS Migration Hub",
+          "ref": "https://aws.amazon.com/migration-hub/",
+          "icon": "Arch_AWS-Migration-Hub_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Site Recovery",
+          "ref": "https://docs.microsoft.com/azure/site-recovery/site-recovery-migrate-to-azure",
+          "icon": "Azure Site Recovery.png"
+        },
+        {
+          "name": "Azure App Service migration",
+          "ref": "https://azure.microsoft.com/en-us/services/app-service/migration-tools/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Migrate for Compute Engine",
+          "ref": "https://cloud.google.com/migrate/compute-engine",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Migrate to Containers",
+          "ref": "https://cloud.google.com/migrate/containers",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Application Migration",
+          "ref": "https://cloud.google.com/solutions/application-migration",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "VPC+ Cloud Migration",
+          "ref": "https://cloud.ibm.com/catalog/services/vpc-cloud-migration",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Rackware RMM",
+          "ref": "https://cloud.ibm.com/catalog/content/Rackware-Golden-Template-1.11-06545490-596b-4133-8516-8425a11b3265-global",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Cloud Migration Tool",
+          "ref": "https://www.alibabacloud.com/help/doc-detail/62394.htm",
+          "icon": "ecs.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Server Migration Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/sms.html",
+          "icon": "sms.png"
+        }
+      ]
+    }
+  ]
+}

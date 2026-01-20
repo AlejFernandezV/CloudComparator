@@ -1,0 +1,94 @@
+{
+  "category": "Internet of Things",
+  "subcategory": "IoT Platform",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS IoT Platform",
+          "ref": "https://aws.amazon.com/iot/",
+          "icon": "Internet-Of-Things_AWSIoT.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure IoT Platform",
+          "ref": "https://azure.microsoft.com/overview/iot/",
+          "icon": "Azure IoT Hub.png"
+        },
+        {
+          "name": "Azure IoT Hub",
+          "ref": "https://azure.microsoft.com/services/iot-hub/",
+          "icon": "Azure IoT Hub.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud IoT Core (Beta)",
+          "ref": "https://cloud.google.com/iot-core/",
+          "icon": "Google-Cloud-Platform.png"
+        },
+        {
+          "name": "Google Cloud IoT",
+          "ref": "https://cloud.google.com/solutions/iot/",
+          "icon": "Google-Cloud-Platform.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Internet of Things Platform",
+          "ref": "https://cloud.ibm.com/docs/services/IoT/getting-started.html",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Node-Red",
+          "ref": "https://cloud.ibm.com/developer/appservice/create-app?starterKit=59c9d5bd-4d31-3611-897a-f94eea80dc9f&defaultLanguage=undefined",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Internet of Things Cloud Service",
+          "ref": "https://cloud.oracle.com/en_US/iot",
+          "icon": "InternetOfThings.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "IoT Platform",
+          "ref": "https://www.alibabacloud.com/product/iot",
+          "icon": "iot.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "IoT Device Management",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/iot.html",
+          "icon": "IoT.png"
+        },
+        {
+          "name": "IoT Device Access",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/iotda.html",
+          "icon": "IoTDeviceAccess.png"
+        },
+        {
+          "name": "Global SIM Link",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/gsl.html",
+          "icon": "gsl.png"
+        }
+      ]
+    }
+  ]
+}

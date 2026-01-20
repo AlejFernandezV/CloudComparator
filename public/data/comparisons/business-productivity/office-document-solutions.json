@@ -1,0 +1,79 @@
+{
+  "category": "Business Productivity",
+  "subcategory": "Office Document Solutions",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon WorkDocs",
+          "ref": "https://aws.amazon.com/workdocs/",
+          "icon": "Arch_Amazon-WorkDocs_64.png"
+        },
+        {
+          "name": "Amazon WorkMail",
+          "ref": "https://aws.amazon.com/workmail/",
+          "icon": "Arch_Amazon-WorkMail_64.png"
+        },
+        {
+          "name": "Amazon WorkLink",
+          "ref": "https://aws.amazon.com/worklink/",
+          "icon": "Arch_Amazon-WorkLink_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Microsoft Office 365",
+          "ref": null,
+          "icon": "Office 365.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Workspace",
+          "ref": "https://workspace.google.com/",
+          "icon": "GSuite.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

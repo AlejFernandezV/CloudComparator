@@ -1,0 +1,84 @@
+{
+  "category": "Storage",
+  "subcategory": "Long Term Cold Storage",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon S3 Glacier",
+          "ref": "https://aws.amazon.com/s3/storage-classes/glacier/",
+          "icon": "Arch_Amazon-Simple-Storage-Service-Glacier_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Archive Storage",
+          "ref": "https://azure.microsoft.com/services/storage/archive/",
+          "icon": "Azure Storage.png"
+        },
+        {
+          "name": "Azure Cool Storage",
+          "ref": "https://azure.microsoft.com/pricing/details/storage/blobs/",
+          "icon": "Azure Storage.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Storage",
+          "ref": "https://cloud.google.com/storage/",
+          "icon": "Cloud-Storage.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Object Storage-ColdVault",
+          "ref": "https://www.ibm.com/cloud/object-storage",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Archive",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/cloud-object-storage-infrastructure?topic=cloud-object-storage-infrastructure-archiving-data",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Archive Storage",
+          "ref": "https://www.oracle.com/cloud/storage/archive-storage.html",
+          "icon": "storage.png"
+        },
+        {
+          "name": "Oracle Cloud Object Storage Infrequent Access Tier",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Object Storage Archive",
+          "ref": "https://www.alibabacloud.com/product/oss",
+          "icon": "OSS.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Object Storage Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/obs.html",
+          "icon": "obs.png"
+        }
+      ]
+    }
+  ]
+}

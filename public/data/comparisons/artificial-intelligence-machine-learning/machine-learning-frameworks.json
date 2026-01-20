@@ -1,0 +1,79 @@
+{
+  "category": "Artificial Intelligence / Machine Learning",
+  "subcategory": "Machine Learning Frameworks",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "TensorFlow on AWS",
+          "ref": "https://aws.amazon.com/tensorflow/",
+          "icon": "Arch_TensorFlow-on-AWS_64.png"
+        },
+        {
+          "name": "PyTorch on AWS",
+          "ref": "https://aws.amazon.com/pytorch/",
+          "icon": "Arch_TorchServe_64.png"
+        },
+        {
+          "name": "Apache MXNet on AWS",
+          "ref": "https://aws.amazon.com/mxnet/",
+          "icon": "Arch_Apache-MXNet-on-AWS_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Vertex AI (TensorFlow, PyTorch, XGBoost, Scikit-Learn)",
+          "ref": "https://cloud.google.com/vertex-ai",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "ModelArts",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/modelarts.html",
+          "icon": "ModelArts.png"
+        }
+      ]
+    }
+  ]
+}

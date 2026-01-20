@@ -1,0 +1,211 @@
+<div
+  class="space-y-6 rounded-2xl border border-slate-100 bg-linear-to-br from-amber-50 via-white to-sky-50 p-4 md:p-6 shadow-[0_20px_60px_-40px_rgba(15,23,42,0.6)]"
+>
+  <div *ngIf="error" class="rounded-lg border border-red-200 bg-red-50 text-red-800 p-4">
+    {{ error }}
+  </div>
+
+  <ng-container *ngIf="viewModel$ | async as vm">
+    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <div>
+        <p class="text-xs font-semibold text-amber-700 uppercase tracking-[0.2em]">
+          {{ vm.category }}
+        </p>
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">
+          {{ vm.subcategory }}
+        </h1>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <p-select
+          [options]="providerOptions"
+          optionLabel="label"
+          optionValue="value"
+          [formControl]="providerControl"
+          placeholder="Selecciona proveedor"
+          class="min-w-52"
+        />
+      </div>
+    </div>
+
+    <ng-container *ngIf="loading">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <p-skeleton height="140px" borderRadius="12px" />
+        <p-skeleton height="140px" borderRadius="12px" />
+        <p-skeleton height="140px" borderRadius="12px" />
+      </div>
+      <p-skeleton height="320px" class="mt-4" borderRadius="14px" />
+    </ng-container>
+
+    <ng-container *ngIf="!loading">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <p-card
+          class="lg:col-span-2 border border-slate-100 bg-white/90 shadow-[0_10px_30px_-24px_rgba(15,23,42,0.6)]"
+        >
+          <ng-template pTemplate="header">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <ng-container *ngIf="getProviderLogo(vm.selectedProvider); else providerIcon">
+                  <img
+                    [src]="getProviderLogo(vm.selectedProvider)!"
+                    [alt]="getProviderLabel(vm.selectedProvider)"
+                    class="h-10 w-10 object-contain rounded-full bg-white shadow-sm"
+                  />
+                </ng-container>
+                <ng-template #providerIcon>
+                  <span
+                    class="h-10 w-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-600"
+                  >
+                    <i class="pi pi-cloud"></i>
+                  </span>
+                </ng-template>
+                <div>
+                  <p class="text-xs uppercase tracking-wide text-slate-500">Proveedor base</p>
+                  <p class="text-lg font-bold text-slate-900">
+                    {{ getProviderLabel(vm.selectedProvider) }}
+                  </p>
+                </div>
+              </div>
+              <p-tag value="Servicio seleccionado" severity="info" />
+            </div>
+          </ng-template>
+
+          <div *ngIf="vm.selectedService; else emptyService" class="space-y-2">
+            <h3 class="text-xl font-semibold text-slate-900">
+              {{ vm.selectedService.name }}
+            </h3>
+            <p class="text-sm text-slate-500">{{ vm.category }} · {{ vm.subcategory }}</p>
+            <a
+              *ngIf="vm.selectedService.ref; else noRefSelected"
+              [href]="vm.selectedService.ref!"
+              target="_blank"
+              class="inline-flex items-center gap-2 text-amber-700 font-semibold hover:underline"
+            >
+              Ver referencia oficial
+              <i class="pi pi-external-link text-xs"></i>
+            </a>
+            <ng-template #noRefSelected>
+              <p class="text-sm text-slate-500 italic">No disponible</p>
+            </ng-template>
+          </div>
+
+          <ng-template #emptyService>
+            <div class="text-sm text-slate-500">
+              No hay servicios que coincidan con la búsqueda para este proveedor.
+            </div>
+          </ng-template>
+        </p-card>
+
+        <p-card
+          class="border border-slate-100 bg-white/90 shadow-[0_10px_30px_-24px_rgba(15,23,42,0.6)]"
+        >
+          <ng-template pTemplate="header">
+            <p class="text-sm font-semibold text-slate-900">Servicios del proveedor</p>
+          </ng-template>
+
+          <div class="space-y-2 max-h-48 overflow-y-auto pr-1">
+            <div
+              *ngFor="let service of vm.servicesForProvider"
+              class="p-2 rounded-md border border-slate-100 hover:border-amber-200 cursor-pointer transition bg-white"
+              [ngClass]="{
+                'bg-amber-50 border-amber-200': service.name === vm.selectedService?.name
+              }"
+              (click)="serviceControl.setValue(service.name)"
+            >
+              <p class="text-sm font-semibold text-slate-900">{{ service.name }}</p>
+              <p class="text-xs text-slate-500 truncate">
+                {{ service.ref || 'No disponible' }}
+              </p>
+            </div>
+
+            <div *ngIf="!vm.servicesForProvider.length" class="text-sm text-slate-500">
+              No hay servicios para este proveedor.
+            </div>
+          </div>
+        </p-card>
+      </div>
+
+      <div
+        class="bg-white/90 border border-slate-100 rounded-xl shadow-[0_12px_30px_-26px_rgba(15,23,42,0.6)] p-4"
+      >
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <p class="text-xs uppercase tracking-wide text-slate-500">Equivalencias</p>
+            <h2 class="text-xl font-bold text-slate-900">Servicios en otros proveedores</h2>
+          </div>
+        </div>
+
+        <p-table
+          [value]="vm.otherProviders"
+          styleClass="p-datatable-sm"
+          [tableStyle]="{ 'min-width': '100%' }"
+          *ngIf="vm.otherProviders.length; else emptyTable"
+        >
+          <ng-template pTemplate="header">
+            <tr>
+              <th class="w-48">Proveedor</th>
+              <th>Servicio equivalente</th>
+              <th class="w-40 text-center">Referencia</th>
+            </tr>
+          </ng-template>
+          <ng-template pTemplate="body" let-row>
+            <tr>
+              <td>
+                <div class="flex items-center gap-3">
+                  <ng-container *ngIf="getProviderLogo(row.provider); else fallbackIcon">
+                    <img
+                      [src]="getProviderLogo(row.provider)!"
+                      [alt]="getProviderLabel(row.provider)"
+                      class="h-7 w-7 object-contain rounded-full bg-white shadow-sm"
+                    />
+                  </ng-container>
+                  <ng-template #fallbackIcon>
+                    <span
+                      class="h-7 w-7 rounded-full bg-slate-100 flex items-center justify-center text-slate-500"
+                    >
+                      <i class="pi pi-cloud"></i>
+                    </span>
+                  </ng-template>
+                  <span class="font-semibold text-slate-900">
+                    {{ getProviderLabel(row.provider) || (row.provider | titlecase) }}
+                  </span>
+                </div>
+              </td>
+              <td>
+                <div class="flex items-center gap-3">
+                  <div>
+                    <p class="text-sm font-medium text-slate-900">
+                      {{ row.name || 'No disponible' }}
+                    </p>
+                    <p class="text-xs text-slate-500">{{ vm.category }} · {{ vm.subcategory }}</p>
+                  </div>
+                </div>
+              </td>
+              <td class="text-center">
+                <a
+                  *ngIf="row.ref; else noRef"
+                  [href]="row.ref!"
+                  target="_blank"
+                  class="inline-flex items-center gap-2 text-amber-700 font-semibold hover:underline"
+                >
+                  Ver ficha
+                  <i class="pi pi-external-link text-xs"></i>
+                </a>
+                <ng-template #noRef>
+                  <span class="text-sm text-slate-500">No disponible</span>
+                </ng-template>
+              </td>
+            </tr>
+          </ng-template>
+        </p-table>
+
+        <ng-template #emptyTable>
+          <div class="flex items-center gap-3 text-sm text-slate-500 py-6">
+            <i class="pi pi-inbox text-lg"></i>
+            <span>No encontramos equivalencias para los filtros aplicados.</span>
+          </div>
+        </ng-template>
+      </div>
+    </ng-container>
+  </ng-container>
+</div>

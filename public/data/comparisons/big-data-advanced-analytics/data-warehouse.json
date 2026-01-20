@@ -1,0 +1,74 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Data Warehouse",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Redshift",
+          "ref": "https://aws.amazon.com/redshift/",
+          "icon": "Database_AmazonRedshift.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure SQL Data Warehouse",
+          "ref": "https://azure.microsoft.com/services/sql-data-warehouse/",
+          "icon": "Azure Data Warehouse.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "BigQuery",
+          "ref": "https://cloud.google.com/bigquery/",
+          "icon": "BigQuery.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Db2 Warehouse",
+          "ref": "https://cloud.ibm.com/catalog/services/db2-warehouse",
+          "icon": "WoC_thicker_logo_10_23.svg"
+        },
+        {
+          "name": "Netezza Performance Server",
+          "ref": "https://cloud.ibm.com/nzsaas/create",
+          "icon": "NetezzaPerformanceServer.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Autonomous Data Warehouse",
+          "ref": "https://www.oracle.com/autonomous-database/autonomous-data-warehouse/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba MaxCompute ODPS",
+          "ref": "https://www.alibabacloud.com/product/maxcompute",
+          "icon": "MaxCompute.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Warehouse Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dws.html",
+          "icon": "dws.png"
+        }
+      ]
+    }
+  ]
+}

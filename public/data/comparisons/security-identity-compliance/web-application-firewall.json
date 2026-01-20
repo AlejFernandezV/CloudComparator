@@ -1,0 +1,69 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Web Application Firewall",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS WAF",
+          "ref": "https://aws.amazon.com/waf/",
+          "icon": "Security-Identity_AWSWAF.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure WAF",
+          "ref": null,
+          "icon": "Firewall.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Internet Services",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/cis?topic=cis-about-ibm-cloud-internet-services-cis",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Web Application Firewall",
+          "ref": "https://www.oracle.com/cloud/security/cloud-services/web-application-firewall.html",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Web Application Firewall",
+          "ref": "https://www.alibabacloud.com/product/waf",
+          "icon": "waf.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Web Application Firewall",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/waf.html",
+          "icon": "waf.png"
+        }
+      ]
+    }
+  ]
+}

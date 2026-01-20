@@ -1,0 +1,74 @@
+{
+  "category": "Database",
+  "subcategory": "Graph Database",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Neptune",
+          "ref": "https://aws.amazon.com/neptune/",
+          "icon": "Arch_Amazon-Neptune_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Graph",
+          "ref": "https://www.ibm.com/analytics/ca/en/technology/cloud-data-services/graph/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Graph Database",
+          "ref": "https://www.oracle.com/database/graph/",
+          "icon": "NoSQL.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "GraphDB (GDB) (Coming Soon...)",
+          "ref": "https://www.alibabacloud.com/product/databases",
+          "icon": "gdb.png"
+        },
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Graph Engine Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ges.html",
+          "icon": "ges.png"
+        }
+      ]
+    }
+  ]
+}

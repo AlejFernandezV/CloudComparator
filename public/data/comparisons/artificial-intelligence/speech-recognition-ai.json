@@ -1,0 +1,94 @@
+{
+  "category": "Artificial Intelligence",
+  "subcategory": "Speech Recognition AI",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Polly",
+          "ref": null,
+          "icon": "aws.png"
+        },
+        {
+          "name": "Amazon Transcribe",
+          "ref": "https://aws.amazon.com/transcribe/",
+          "icon": "aws.png"
+        },
+        {
+          "name": "Amazon Translate",
+          "ref": "https://aws.amazon.com/translate/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Speaker Recognition",
+          "ref": "https://docs.microsoft.com/azure/cognitive-services/speech-service/speaker-recognition-overview",
+          "icon": "Azure Cognative Services - Speech_COLOR.png"
+        },
+        {
+          "name": "Speech To Text",
+          "ref": "https://docs.microsoft.com/azure/cognitive-services/speech-service/index-speech-to-text",
+          "icon": "Azure Cognative Services - Speech_COLOR.png"
+        },
+        {
+          "name": "Speech Translation",
+          "ref": "https://docs.microsoft.com/azure/cognitive-services/speech-service/index-speech-translation",
+          "icon": "Azure Cognative Services - Speech_COLOR.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Translation API",
+          "ref": "https://cloud.google.com/translate/",
+          "icon": "Speech-API.png"
+        },
+        {
+          "name": "Speech API",
+          "ref": "https://cloud.google.com/speech/",
+          "icon": "Speech-API.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Speech to Text",
+          "ref": "https://cloud.ibm.com/docs/services/speech-to-text?topic=speech-to-text-gettingStarted",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Speech Interaction Service",
+          "ref": "https://support.huaweicloud.com/intl/en-us/sis/index.html",
+          "icon": "nlp.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Internet of Things",
+  "subcategory": "IoT Development Solutions",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Greengrass",
+          "ref": "https://aws.amazon.com/greengrass/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure IoT SDK",
+          "ref": null,
+          "icon": "Azure SDK.png"
+        },
+        {
+          "name": "Azure IoT Edge",
+          "ref": "https://azure.microsoft.com/blog/microsoft-launches-azure-iot-technical-training-developers-can-start-quickly-with-iot/",
+          "icon": "Azure SDK.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Internet of Things Platform",
+          "ref": "https://cloud.ibm.com/docs/services/IoT/getting-started.html",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "IoT Device Access",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/iotda.html",
+          "icon": "IoTDeviceAccess.png"
+        }
+      ]
+    }
+  ]
+}

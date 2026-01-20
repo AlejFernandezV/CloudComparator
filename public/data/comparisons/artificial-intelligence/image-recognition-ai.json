@@ -1,0 +1,99 @@
+{
+  "category": "Artificial Intelligence",
+  "subcategory": "Image Recognition AI",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Rekognition",
+          "ref": null,
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Emotion API",
+          "ref": "https://azure.microsoft.com/services/cognitive-services/emotion/",
+          "icon": "Azure Cognative Services - emotion_COLOR.png"
+        },
+        {
+          "name": "Face API",
+          "ref": "https://azure.microsoft.com/services/cognitive-services/face/",
+          "icon": "Azure Cognative Services - emotion_COLOR.png"
+        },
+        {
+          "name": "Computer Vision",
+          "ref": "https://docs.microsoft.com/azure/cognitive-services/computer-vision/",
+          "icon": "Azure Cognative Services - emotion_COLOR.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Vision API",
+          "ref": null,
+          "icon": "Vision-API.png"
+        },
+        {
+          "name": "Cloud Video Intelligence",
+          "ref": "https://cloud.google.com/video-intelligence/",
+          "icon": "Vision-API.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Visual Recognition",
+          "ref": "https://cloud.ibm.com/docs/services/visual-recognition?topic=visual-recognition-index",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Image Search",
+          "ref": "https://www.alibabacloud.com/product/imagesearch",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Image Recognition",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/image.html",
+          "icon": "img.png"
+        },
+        {
+          "name": "Image Search",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/imagesearch.html",
+          "icon": "imageSearch.png"
+        },
+        {
+          "name": "Content Moderation",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/moderation.html",
+          "icon": "moderation.png"
+        },
+        {
+          "name": "Video Intelligent Analysis Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/vias.html",
+          "icon": "vct.png"
+        }
+      ]
+    }
+  ]
+}

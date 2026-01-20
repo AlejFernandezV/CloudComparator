@@ -1,0 +1,84 @@
+{
+  "category": "Business Productivity",
+  "subcategory": "Desktop Application Streaming",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon AppStream 2.0",
+          "ref": "https://aws.amazon.com/appstream2/",
+          "icon": "Arch_Amazon-AppStream_64.png"
+        },
+        {
+          "name": "Amazon WorkSpaces",
+          "ref": "https://aws.amazon.com/workspaces/",
+          "icon": "Arch_Amazon-WorkSpaces_64.png"
+        },
+        {
+          "name": "NICE DCV",
+          "ref": "https://aws.amazon.com/hpc/dcv/",
+          "icon": "Arch_NICE-DCV_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Virtual Desktop",
+          "ref": "https://azure.microsoft.com/en-us/products/virtual-desktop/",
+          "icon": "Windows-Virtual-Desktop.svg"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Workspace",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/workspace.html",
+          "icon": "EnterpriseAPPWorkspace.png"
+        },
+        {
+          "name": "FusionCloud Desktop",
+          "ref": "https://carrier.huawei.com/en/products/it/cloud-transformation/fusioncloud-desktop",
+          "icon": "EnterpriseAPPWorkspace.png"
+        }
+      ]
+    }
+  ]
+}

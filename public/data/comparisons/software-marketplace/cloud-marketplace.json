@@ -1,0 +1,69 @@
+{
+  "category": "Software MarketPlace",
+  "subcategory": "Cloud Marketplace",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Marketplace",
+          "ref": "https://aws.amazon.com/marketplace",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure MarketPlace",
+          "ref": "https://azuremarketplace.microsoft.com/marketplace/apps",
+          "icon": "Azure Store_Marketplace.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "MarketPlace",
+          "ref": "https://cloud.google.com/marketplace",
+          "icon": "Google-Cloud-Platform.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Partner Center",
+          "ref": "https://cloud.ibm.com/partner-center",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Market Place",
+          "ref": "https://cloudmarketplace.oracle.com/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba Cloud Marketplace",
+          "ref": "https://www.alibabacloud.com/marketplace",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "KooGallery",
+          "ref": "https://marketplace.huaweicloud.com/intl/",
+          "icon": "market.png"
+        }
+      ]
+    }
+  ]
+}

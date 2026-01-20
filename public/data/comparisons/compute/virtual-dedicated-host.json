@@ -1,0 +1,79 @@
+{
+  "category": "Compute",
+  "subcategory": "Virtual Dedicated Host",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon EC2 Dedicated Hosts",
+          "ref": "https://aws.amazon.com/ec2/dedicated-hosts/",
+          "icon": "Arch-Category_Compute_64.png"
+        },
+        {
+          "name": "AWS Nitro Enclaves",
+          "ref": "https://aws.amazon.com/ec2/nitro/nitro-enclaves/",
+          "icon": "Arch_AWS-Nitro-Enclaves_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Dedicated Host",
+          "ref": "https://azure.microsoft.com/services/virtual-machines/dedicated-host/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Sole Tenant Node (Beta)",
+          "ref": "https://cloud.google.com/compute/docs/nodes/",
+          "icon": "Compute-Engine.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Dedicated Virtual Servers Infrastructure (VSi)",
+          "ref": "https://cloud.ibm.com/docs/vsi?topic=virtual-servers-dedicated-virtual-servers",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "Dedicated host for VPC",
+          "ref": "https://cloud.ibm.com/vpc-ext/provision/dedicatedHost",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Dedicated Virtual Machine Hosts",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm",
+          "icon": "compute.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Dedicated Host",
+          "ref": "https://www.alibabacloud.com/product/ddh",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Dedicated Host",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/deh.html",
+          "icon": "deh.png"
+        }
+      ]
+    }
+  ]
+}

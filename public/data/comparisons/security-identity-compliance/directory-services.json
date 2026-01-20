@@ -1,0 +1,94 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Directory Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Directory Service",
+          "ref": "https://aws.amazon.com/directoryservice/",
+          "icon": "Security-Identity_AWSDirectoryService.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Active Directory",
+          "ref": "https://azure.microsoft.com/services/active-directory/",
+          "icon": "Azure Active Directory.png"
+        },
+        {
+          "name": "Azure Active Directory B2C",
+          "ref": "https://azure.microsoft.com/services/active-directory-b2c/",
+          "icon": "Azure Active Directory.png"
+        },
+        {
+          "name": "Azure Active Directory Domain Services",
+          "ref": "https://azure.microsoft.com/services/active-directory-ds/",
+          "icon": "Azure Active Directory.png"
+        },
+        {
+          "name": "Azure Active Directory Multi Factor Authentication",
+          "ref": "https://azure.microsoft.com/services/multi-factor-authentication/",
+          "icon": "Azure Active Directory.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud IAM",
+          "ref": "https://cloud.google.com/iam/",
+          "icon": "Cloud-IAM.png"
+        },
+        {
+          "name": "Cloud Identity-Aware Proxy",
+          "ref": "https://cloud.google.com/iap/",
+          "icon": "Cloud-Identity-Aware-Proxy.png"
+        },
+        {
+          "name": "Security Key Enforcement",
+          "ref": "https://cloud.google.com/security-key/",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "App ID",
+          "ref": "https://cloud.ibm.com/catalog/services/app-id",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Directory Services",
+          "ref": "https://www.oracle.com/security/identity-management/directory-services/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Resource Access Management",
+          "ref": "https://www.alibabacloud.com/help/doc-detail/96239.htm",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

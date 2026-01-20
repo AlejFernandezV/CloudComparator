@@ -1,0 +1,69 @@
+{
+  "category": "Compute",
+  "subcategory": "Serverless container platform",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS App Runner",
+          "ref": "https://aws.amazon.com/apprunner/",
+          "icon": "Arch_AWS-AppRunner.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Container Apps",
+          "ref": "https://azure.microsoft.com/en-us/services/container-apps/",
+          "icon": "Azure Container Service.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Cloud Run",
+          "ref": "https://cloud.google.com/run",
+          "icon": "Cloud-Run.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Code Engine",
+          "ref": "https://cloud.ibm.com/codeengine",
+          "icon": "codeEngineBright.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Functions",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/Functions/Concepts/functionsoverview.htm",
+          "icon": "functions.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Application Engine",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cae.html",
+          "icon": "cae.png"
+        }
+      ]
+    }
+  ]
+}

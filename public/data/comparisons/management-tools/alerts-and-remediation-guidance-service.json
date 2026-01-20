@@ -1,0 +1,99 @@
+{
+  "category": "Management Tools",
+  "subcategory": "Alerts and Remediation Guidance Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Personal Health Dashboard",
+          "ref": "https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/",
+          "icon": "Arch_AWS-Personal-Health-Dashboard_64.png"
+        },
+        {
+          "name": "Amazon CloudWatch",
+          "ref": "https://aws.amazon.com/cloudwatch/",
+          "icon": "Arch_Amazon-CloudWatch_64.png"
+        },
+        {
+          "name": "AWS Security Hub",
+          "ref": "https://aws.amazon.com/security-hub/",
+          "icon": "Arch_AWS-Security-Hub_64.png"
+        },
+        {
+          "name": "AWS Audit Manager",
+          "ref": "https://aws.amazon.com/audit-manager/",
+          "icon": "Arch_AWS-Audit-Manager_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Monitor",
+          "ref": "https://docs.microsoft.com/azure/monitoring-and-diagnostics/monitoring-overview-azure-monitor",
+          "icon": "Azure monitor.png"
+        },
+        {
+          "name": "Azure Operations Management Suite (OMS)",
+          "ref": "https://www.microsoft.com/cloud-platform/operations-management-suite",
+          "icon": "Azure OMS.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Management Cloud",
+          "ref": "https://cloud.oracle.com/en_US/management",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Cloud Guard",
+          "ref": "https://www.oracle.com/security/cloud-security/cloud-guard/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Security Advisor",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/SecurityAdvisor/Concepts/securityadvisoroverview.htm",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Cloud monitoring, Notification and Alerts",
+          "ref": "https://www.alibabacloud.com/product/cloud-monitor",
+          "icon": "CloudMonitor.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Eye",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ces.html",
+          "icon": "ces.png"
+        }
+      ]
+    }
+  ]
+}

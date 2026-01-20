@@ -1,0 +1,99 @@
+{
+  "category": "Artificial Intelligence / Machine Learning",
+  "subcategory": "Business analysis",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Forecast",
+          "ref": "https://aws.amazon.com/forecast/",
+          "icon": "Arch_Amazon-Forecast_64.png"
+        },
+        {
+          "name": "Amazon Fraud Detector",
+          "ref": "https://aws.amazon.com/fraud-detector/",
+          "icon": "Arch_Amazon-Fraud-Detector_64.png"
+        },
+        {
+          "name": "Amazon Lookout for Metrics",
+          "ref": "https://aws.amazon.com/lookout-for-metrics/",
+          "icon": "Arch_Amazon-Lookout-for-Metrics_64.png"
+        },
+        {
+          "name": "Amazon Augmented AI (Amazon A2I)",
+          "ref": "https://aws.amazon.com/augmented-ai/",
+          "icon": "Arch_Amazon-Augmented-AI-A2I_64.png"
+        },
+        {
+          "name": "Amazon Personalize",
+          "ref": "https://aws.amazon.com/personalize/",
+          "icon": "Arch_Amazon-Personalize_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Analysis Service",
+          "ref": "https://docs.microsoft.com/azure/analysis-services/",
+          "icon": "Azure Machine Learning.png"
+        },
+        {
+          "name": "Azure Metrics Advisor",
+          "ref": "https://docs.microsoft.com/azure/analysis-services/",
+          "icon": "Azure Cognitive Services.png"
+        },
+        {
+          "name": "Personalize",
+          "ref": "https://azure.microsoft.com/services/cognitive-services/personalizer/",
+          "icon": "Azure Machine Learning.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Vertex AI (TensorFlow, PyTorch, XGBoost, Scikit-Learn)",
+          "ref": "https://cloud.google.com/vertex-ai",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

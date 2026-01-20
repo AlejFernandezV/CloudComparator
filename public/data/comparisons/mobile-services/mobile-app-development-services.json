@@ -1,0 +1,74 @@
+{
+  "category": "Mobile Services",
+  "subcategory": "Mobile App Development Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Mobile Hub",
+          "ref": null,
+          "icon": "Mobile-Services_AWSMobileHub.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Mobile Apps",
+          "ref": "https://azure.microsoft.com/services/app-service/mobile/",
+          "icon": "Azure App Service - Mobile App (was Mobile Services).png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Mobile App",
+          "ref": null,
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Mobile & Chatbots",
+          "ref": "https://cloud.oracle.com/en_US/mobile/features",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Mobile Hub",
+          "ref": "https://www.oracle.com/application-development/cloud-services/mobile/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

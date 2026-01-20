@@ -1,0 +1,79 @@
+{
+  "category": "Networking & Content Delivery",
+  "subcategory": "Load Balancers",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Elastic Load Balancing",
+          "ref": "https://aws.amazon.com/elasticloadbalancing/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Load Balancer",
+          "ref": "https://azure.microsoft.com/services/load-balancer/",
+          "icon": "Azure load balancer (automatic).png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Load Balancing",
+          "ref": "https://cloud.google.com/load-balancing/",
+          "icon": "Cloud-Load-Balancing.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Load Balancers",
+          "ref": "https://cloud.ibm.com/docs/vpc?topic=vpc-nlb-vs-elb",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud Load Balancer for VPC",
+          "ref": "https://cloud.ibm.com/catalog/infrastructure/load-balancer-group",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Citrix NetScaler VPX",
+          "ref": "https://cloud.ibm.com/catalog/infrastructure/load-balancer-group",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Load Balancing",
+          "ref": "https://www.oracle.com/cloud/networking/load-balancing/",
+          "icon": "LoadBalancing.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Server Load Balancer",
+          "ref": "https://www.alibabacloud.com/product/server-load-balancer",
+          "icon": "SLB.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Elastic Load Balance",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/elb.html",
+          "icon": "elb.png"
+        }
+      ]
+    }
+  ]
+}

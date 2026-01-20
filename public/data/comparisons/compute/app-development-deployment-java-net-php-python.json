@@ -1,0 +1,84 @@
+{
+  "category": "Compute",
+  "subcategory": "App Development/ Deployment (Java /.Net /PHP /Python)",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Elastic Beanstalk",
+          "ref": "https://aws.amazon.com/elasticbeanstalk/",
+          "icon": "Arch_AWS-Elastic-Beanstalk_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Web Apps",
+          "ref": "https://azure.microsoft.com/services/app-service/web/",
+          "icon": "Azure App Service - Web App (was Websites).png"
+        },
+        {
+          "name": "Azure Cloud Services",
+          "ref": "https://azure.microsoft.com/services/cloud-services/",
+          "icon": "Azure Cloud Services - Web roles.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google App engine",
+          "ref": "https://cloud.google.com/appengine/",
+          "icon": "App-Engine.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Code Engine",
+          "ref": "https://cloud.ibm.com/codeengine",
+          "icon": "codeEngineBright.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Application Container Cloud Service",
+          "ref": "https://docs.oracle.com/en/cloud/paas/app-container-cloud/index.html",
+          "icon": "applicationcontainer.png"
+        },
+        {
+          "name": "Java Cloud Service",
+          "ref": "https://cloud.oracle.com/en_US/java",
+          "icon": "applicationcontainer.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Enterprise Distributed Application Service",
+          "ref": "https://www.alibabacloud.com/product/edas",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "CodeArts",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/devcloud.html",
+          "icon": "da.png"
+        },
+        {
+          "name": "Cloud Application Engine",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cae.html",
+          "icon": "cae.png"
+        }
+      ]
+    }
+  ]
+}

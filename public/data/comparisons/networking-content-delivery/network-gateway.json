@@ -1,0 +1,89 @@
+{
+  "category": "Networking & Content Delivery",
+  "subcategory": "Network Gateway",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Site-to-Site VPN",
+          "ref": "https://aws.amazon.com/vpn/site-to-site-vpn/",
+          "icon": "Arch_AWS-Site-to-Site-VPN_64.png"
+        },
+        {
+          "name": "AWS Client VPN",
+          "ref": "https://aws.amazon.com/vpn/client-vpn/",
+          "icon": "Arch_AWS-Client-VPN_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure VPN Gateway",
+          "ref": "https://azure.microsoft.com/pricing/details/vpn-gateway/",
+          "icon": "Azure VPN Gateway.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud VPN",
+          "ref": "https://cloud.google.com/products/networking/",
+          "icon": "Cloud-Virtual-Network.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Classic IPSEC-VPN",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/iaas-vpn?topic=VPN-about-iaas-vpn",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "VPN gateway for VPC",
+          "ref": "https://cloud.ibm.com/docs/vpc-on-classic-network?topic=vpc-on-classic-network---using-vpn-with-your-vpc",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle VPN Connect",
+          "ref": "https://www.oracle.com/cloud/networking/vpn-connect.html",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "VPN Gateway",
+          "ref": "https://www.alibabacloud.com/product/vpn-gateway",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "VPN Gateway",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/vpn.html",
+          "icon": "vpn.png"
+        },
+        {
+          "name": "NAT Gateway",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/nat.html",
+          "icon": "csg.png"
+        },
+        {
+          "name": "Direct Connect",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dc.html",
+          "icon": "dc.png"
+        }
+      ]
+    }
+  ]
+}

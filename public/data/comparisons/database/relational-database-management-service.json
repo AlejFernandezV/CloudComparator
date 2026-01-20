@@ -1,0 +1,199 @@
+{
+  "category": "Database",
+  "subcategory": "Relational Database Management Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Aurora",
+          "ref": "https://aws.amazon.com/rds/aurora/",
+          "icon": "Arch_Amazon-Aurora_64.png"
+        },
+        {
+          "name": "Amazon RDS",
+          "ref": "https://aws.amazon.com/rds/",
+          "icon": "Arch_Amazon-RDS_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure SQL Database",
+          "ref": "https://azure.microsoft.com/services/sql-database/",
+          "icon": "Azure SQL Database.png"
+        },
+        {
+          "name": "SQL Server Stretch Database",
+          "ref": "https://azure.microsoft.com/services/sql-server-stretch-database/",
+          "icon": "Azure SQL Database.png"
+        },
+        {
+          "name": "Azure Database for MySQL",
+          "ref": "https://azure.microsoft.com/services/mysql/",
+          "icon": "Azure SQL Database.png"
+        },
+        {
+          "name": "Azure Database for PostgresSQL",
+          "ref": "https://azure.microsoft.com/services/postgresql/",
+          "icon": "Azure SQL Database.png"
+        },
+        {
+          "name": "Azure SQL Database Edge",
+          "ref": "https://azure.microsoft.com/services/sql-database-edge/",
+          "icon": "Azure SQL Database.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud SQL",
+          "ref": "https://cloud.google.com/sql/",
+          "icon": "Cloud-SQL.png"
+        },
+        {
+          "name": "Cloud Spanner",
+          "ref": "https://cloud.google.com/spanner/",
+          "icon": "Cloud-Spanner.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Db2",
+          "ref": "https://cloud.ibm.com/catalog/services/db2",
+          "icon": "none.png"
+        },
+        {
+          "name": "Db2 Hosted",
+          "ref": "https://cloud.ibm.com/catalog/services/db2-hosted",
+          "icon": "none.png"
+        },
+        {
+          "name": "Informix",
+          "ref": "https://cloud.ibm.com/catalog/services/informix",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Databases for PostgreSQL",
+          "ref": "https://cloud.ibm.com/catalog/services/databases-for-postgresql",
+          "icon": "postgresql.svg"
+        },
+        {
+          "name": "Databases for EDB",
+          "ref": "https://cloud.ibm.com/databases/databases-for-enterprisedb/create",
+          "icon": "edb.svg"
+        },
+        {
+          "name": "Compose for MySQL(Beta)",
+          "ref": "https://cloud.ibm.com/catalog/services/compose-for-mysql",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Databases for MySQL",
+          "ref": "https://cloud.ibm.com/databases/databases-for-mysql/create",
+          "icon": "mysql.svg"
+        },
+        {
+          "name": "Hyper Protect DBaaS for PostgreSQL",
+          "ref": "https://cloud.ibm.com/catalog/services/hyper-protect-dbaas-for-postgresql",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Database Cloud Service - Virtual Machine",
+          "ref": "https://www.oracle.com/database/vm-cloud.html",
+          "icon": "database.png"
+        },
+        {
+          "name": "Oracle Database Cloud Service - Bare Metal",
+          "ref": "https://www.oracle.com/database/bare-metal-cloud.html",
+          "icon": "database.png"
+        },
+        {
+          "name": "Oracle Exadata Cloud Service",
+          "ref": "https://www.oracle.com/engineered-systems/exadata/cloud-service/",
+          "icon": "database.png"
+        },
+        {
+          "name": "Oracle Autonomous Data Warehouse",
+          "ref": "https://www.oracle.com/autonomous-database/autonomous-data-warehouse/",
+          "icon": "database.png"
+        },
+        {
+          "name": "Oracle Autonomous Transaction Processing",
+          "ref": "https://www.oracle.com/autonomous-database/autonomous-transaction-processing/",
+          "icon": "database.png"
+        },
+        {
+          "name": "MySQL Database Service",
+          "ref": "https://www.oracle.com/mysql/",
+          "icon": "database.png"
+        },
+        {
+          "name": "MySQL Heatwave Service",
+          "ref": "https://docs.oracle.com/en-us/iaas/mysql-database/doc/heatwave.html",
+          "icon": "database.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "ApsaraDB for RDS MYSQL",
+          "ref": "https://www.alibabacloud.com/product/apsaradb-for-rds/",
+          "icon": "rds.png"
+        },
+        {
+          "name": "ApsaraDB for RDS SQL Server",
+          "ref": "https://www.alibabacloud.com/product/apsaradb-for-rds/",
+          "icon": "rds.png"
+        },
+        {
+          "name": "ApsaraDB for RDS PostgreSQL",
+          "ref": "https://www.alibabacloud.com/product/apsaradb-for-rds/",
+          "icon": "rds.png"
+        },
+        {
+          "name": "Distributed Relational Database Service (DRDS) ",
+          "ref": "https://www.alibabacloud.com/product/drds?spm=a3c0i.11270126.675768.dnavproductsd7.6c8668dcRLNbeB",
+          "icon": "rds.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "GaussDB",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/gaussdb.html",
+          "icon": "GaussDBforOpenGauss.png"
+        },
+        {
+          "name": "RDS for MySQL",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/mysql.html",
+          "icon": "mysql.png"
+        },
+        {
+          "name": "RDS for PostgreSQL",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/pg.html",
+          "icon": "PostgreSQL.png"
+        },
+        {
+          "name": "TaurusDB",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/taurusdb.html",
+          "icon": "taurusdb.png"
+        },
+        {
+          "name": "RDS for MariaDB",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/mariadb.html",
+          "icon": "databaseRDS.png"
+        }
+      ]
+    }
+  ]
+}

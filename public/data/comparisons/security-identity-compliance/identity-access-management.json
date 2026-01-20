@@ -1,0 +1,79 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Identity & Access Management",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Identity and Access Management (IAM)",
+          "ref": "https://aws.amazon.com/documentation/iam/",
+          "icon": "Security-Identity_AWSIAM.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Active Directory",
+          "ref": "https://azure.microsoft.com/services/active-directory/",
+          "icon": "Azure Active Directory.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud IAM",
+          "ref": "https://cloud.google.com/iam/",
+          "icon": "Cloud-IAM.png"
+        },
+        {
+          "name": "Cloud Identity-Aware Proxy",
+          "ref": "https://cloud.google.com/iap/",
+          "icon": "Cloud-Identity-Aware-Proxy.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Identity & Access Management",
+          "ref": "https://cloud.ibm.com/docs/iam?topic=iam-iamoverview",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Identity and Access Management (IAM)",
+          "ref": "https://www.oracle.com/security/identity-management/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Identity Cloud Service",
+          "ref": "https://www.oracle.com/security/cloud-security/identity-cloud/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Resource Access Management        ",
+          "ref": "https://www.alibabacloud.com/product/ram",
+          "icon": "ram.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Identity and Access Management",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/iam.html",
+          "icon": "iam.png"
+        }
+      ]
+    }
+  ]
+}

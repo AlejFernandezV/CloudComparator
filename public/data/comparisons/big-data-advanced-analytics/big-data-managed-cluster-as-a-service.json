@@ -1,0 +1,69 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Big Data Managed Cluster as a Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon EMR",
+          "ref": "https://aws.amazon.com/emr/",
+          "icon": "Analytics_AmazonEMR.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure HDInsight",
+          "ref": "https://azure.microsoft.com/services/hdinsight/",
+          "icon": "Azure HDInsight.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud DataProc",
+          "ref": "https://cloud.google.com/dataproc/",
+          "icon": "Cloud-Dataproc.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Analytics Engine",
+          "ref": "https://cloud.ibm.com/docs/services/AnalyticsEngine?topic=AnalyticsEngine-IAE-overview",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Big Data Service",
+          "ref": "https://www.oracle.com/big-data/big-data-service/",
+          "icon": "bigdata.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "E-MapReduce Service",
+          "ref": "https://www.alibabacloud.com/product/e-mapreduce",
+          "icon": "emr.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "MapReduce Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/mrs.html",
+          "icon": "MRS.png"
+        }
+      ]
+    }
+  ]
+}

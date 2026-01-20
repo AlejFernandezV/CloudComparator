@@ -1,0 +1,79 @@
+{
+  "category": "Storage",
+  "subcategory": "Virtual Machine Disk Storage",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Elastic Block Storage (EBS)",
+          "ref": "https://aws.amazon.com/ebs/",
+          "icon": "Arch_Amazon-Elastic-Block-Store_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Page Blobs / Premium Storage",
+          "ref": "https://azure.microsoft.com/services/storage/disks/",
+          "icon": "VHD data disk.png"
+        },
+        {
+          "name": "Managed Disks",
+          "ref": "https://azure.microsoft.com/services/managed-disks/",
+          "icon": "VHD data disk.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Persistent Disk",
+          "ref": "https://cloud.google.com/persistent-disk/",
+          "icon": "Persistent-Disk.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Block Storage",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/BlockStorage?topic=BlockStorage-About#getting-started-with-block-storage",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Block Storage for VPC",
+          "ref": "https://cloud.ibm.com/docs/vpc-on-classic-block-storage?topic=vpc-on-classic-block-storage-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Block Volumes",
+          "ref": "https://www.oracle.com/cloud/storage/block-volumes.html",
+          "icon": "blockstorage.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Block Storage",
+          "ref": null,
+          "icon": "OSS.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Elastic Volume Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/evs.html",
+          "icon": "evs.png"
+        }
+      ]
+    }
+  ]
+}

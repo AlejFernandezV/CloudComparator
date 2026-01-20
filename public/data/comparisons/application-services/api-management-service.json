@@ -1,0 +1,94 @@
+{
+  "category": "Application Services",
+  "subcategory": "API Management Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon API Gateway",
+          "ref": null,
+          "icon": "Application-Services_AmazonAPIGateway.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure API Management",
+          "ref": null,
+          "icon": "Azure API Management.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Apigee API Platform",
+          "ref": "https://cloud.google.com/apigee-api-management/",
+          "icon": "Blue-Hexagon.png"
+        },
+        {
+          "name": "API Monitization",
+          "ref": "https://cloud.google.com/api-monetization/",
+          "icon": "Blue-Hexagon.png"
+        },
+        {
+          "name": "API Analytics",
+          "ref": "https://cloud.google.com/api-analytics/",
+          "icon": "Blue-Hexagon.png"
+        },
+        {
+          "name": "Apigee Sense",
+          "ref": "https://cloud.google.com/apigee-sense/",
+          "icon": "Blue-Hexagon.png"
+        },
+        {
+          "name": "Cloud Endpoints",
+          "ref": "https://cloud.google.com/endpoints/",
+          "icon": "Blue-Hexagon.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "API connect",
+          "ref": "https://cloud.ibm.com/docs/services/AppConnect?topic=AppConnect-concepts#appconnect",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "API Platform",
+          "ref": "https://www.oracle.com/integration/api-platform/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Apiary",
+          "ref": "https://docs.oracle.com/cloud/apiary/index.html",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "API Gateway",
+          "ref": "https://www.alibabacloud.com/product/api-gateway",
+          "icon": "API.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "API Gateway",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/apig.html",
+          "icon": "apig.png"
+        }
+      ]
+    }
+  ]
+}

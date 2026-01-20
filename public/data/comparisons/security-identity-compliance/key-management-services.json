@@ -1,0 +1,79 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Key Management Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Key Management Service",
+          "ref": null,
+          "icon": "Security-Identity_AWSKMS.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Key Vault",
+          "ref": "https://azure.microsoft.com/services/key-vault/",
+          "icon": "Azure Key Vault.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Key Management Service",
+          "ref": "https://cloud.google.com/kms/",
+          "icon": "Cloud-Platform-Security.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Key Protect",
+          "ref": "https://cloud.ibm.com/catalog/services/key-protect",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Cloud HSM",
+          "ref": "https://cloud.ibm.com/catalog/infrastructure/hardware-security-module",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Hyper Protect Crypto Services",
+          "ref": "https://cloud.ibm.com/catalog/services/hyper-protect-crypto-services",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Vault",
+          "ref": "https://www.oracle.com/security/cloud-security/key-management/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Key Management Service ",
+          "ref": "https://www.alibabacloud.com/product/key-management-service",
+          "icon": "KMS.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Encryption Workshop",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dew.html",
+          "icon": "dew.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Cloud ETL",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Data Pipeline",
+          "ref": "https://aws.amazon.com/datapipeline/",
+          "icon": "Analytics_AWSDataPipeline.png"
+        },
+        {
+          "name": "AWS Glue",
+          "ref": "https://aws.amazon.com/glue/",
+          "icon": "aws.png"
+        },
+        {
+          "name": "Amazon Simple Workflow Service (SWF)",
+          "ref": "https://aws.amazon.com/swf/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Data Factory",
+          "ref": "https://azure.microsoft.com/services/data-factory/",
+          "icon": "Azure Data Factory.png"
+        },
+        {
+          "name": "Azure Data Catalog",
+          "ref": "https://azure.microsoft.com/services/data-catalog/",
+          "icon": "Azure Data Catalog.png"
+        },
+        {
+          "name": "Logic Apps",
+          "ref": "https://azure.microsoft.com/services/logic-apps/",
+          "icon": "Azure App Service - Logic App.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud DataPrep",
+          "ref": "https://cloud.google.com/dataprep/",
+          "icon": "Cloud-Dataprep.png"
+        },
+        {
+          "name": "Cloud Data Fusion",
+          "ref": "https://cloud.google.com/data-fusion/",
+          "icon": "none.png"
+        },
+        {
+          "name": "Cloud Composer",
+          "ref": "https://cloud.google.com/composer/",
+          "icon": "Cloud-Dataprep.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "DataStage",
+          "ref": "https://www.ibm.com/us-en/marketplace/datastage",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Watson Knowledge Catalog",
+          "ref": "https://www.ibm.com/cloud/watson-knowledge-catalog",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Data Flow",
+          "ref": "https://www.oracle.com/big-data/data-flow/",
+          "icon": "integration.png"
+        },
+        {
+          "name": "Oracle Integration",
+          "ref": "https://docs.oracle.com/en/cloud/paas/integration-cloud/index.html",
+          "icon": "integration.png"
+        },
+        {
+          "name": "Data Integrator",
+          "ref": "https://cloud.oracle.com/en_US/data-integrator",
+          "icon": "integration.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "DataWorks",
+          "ref": "https://www.alibabacloud.com/product/ide",
+          "icon": "alibaba.png"
+        },
+        {
+          "name": "Data Integration",
+          "ref": "https://www.alibabacloud.com/product/data-integration",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "DataArts Studio",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dayu.html",
+          "icon": "data.png"
+        }
+      ]
+    }
+  ]
+}

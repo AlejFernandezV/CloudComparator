@@ -1,0 +1,99 @@
+{
+  "category": "Storage",
+  "subcategory": "File Storage (SMB Compatible)",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Elastic File System (EFS)",
+          "ref": "https://aws.amazon.com/efs/",
+          "icon": "Arch_Amazon-Elastic-File-System_64.png"
+        },
+        {
+          "name": "Amazon FSx for Windows File Server",
+          "ref": "https://aws.amazon.com/fsx/windows/",
+          "icon": "Arch_Amazon-FSx-for-Windows-File-Server_64.png"
+        },
+        {
+          "name": "Amazon FSx for Lustre",
+          "ref": "https://aws.amazon.com/fsx/lustre/",
+          "icon": "Arch_Amazon-FSx-for-Lustre_64.png"
+        },
+        {
+          "name": "Amazon FSx for NetApp ONTAP",
+          "ref": "https://aws.amazon.com/fsx/netapp-ontap/",
+          "icon": "Arch_Amazon-FSx-for-NetApp-ONTAP_64.png"
+        },
+        {
+          "name": "Amazon FSx for OpenZFS",
+          "ref": "https://aws.amazon.com/fsx/openzfs/",
+          "icon": "Arch_Amazon-FSx-for-OpenZFS_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Files",
+          "ref": "https://azure.microsoft.com/en-us/services/storage/files/",
+          "icon": "Azure Storage - Files.png"
+        },
+        {
+          "name": "Azure NetApp Files",
+          "ref": "https://azure.microsoft.com/en-gb/services/netapp/",
+          "icon": "Azure NetApp Files.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "File Store",
+          "ref": "http://cloud.google.com/filestore",
+          "icon": "Persistent-Disk.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "File Storage",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/FileStorage?topic=FileStorage-about#getting-started-with-file-storage",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle File Storage Services",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/File/Concepts/filestorageoverview.htm",
+          "icon": "fss.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "NAS File Storage",
+          "ref": "https://www.alibabacloud.com/product/nas",
+          "icon": "nas.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Scalable File Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/sfs.html",
+          "icon": "sfs.png"
+        },
+        {
+          "name": "Scalable File Service Turbo",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/sfsturbo.html",
+          "icon": "sfs.png"
+        }
+      ]
+    }
+  ]
+}

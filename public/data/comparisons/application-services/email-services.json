@@ -1,0 +1,69 @@
+{
+  "category": "Application Services",
+  "subcategory": "Email Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon SES",
+          "ref": "https://aws.amazon.com/ses/",
+          "icon": "Application-Services_AmazonSES_email.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Sendgrid",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/email-delivery?topic=email-delivery-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Email Delivery",
+          "ref": "https://www.oracle.com/cloud/networking/email-delivery.html",
+          "icon": "developer.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Direct Mail",
+          "ref": "https://www.alibabacloud.com/product/directmail",
+          "icon": "directmail.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "KooMessage",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/koomessage.html",
+          "icon": "msgsms.png"
+        }
+      ]
+    }
+  ]
+}

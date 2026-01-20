@@ -1,0 +1,79 @@
+{
+  "category": "Compute",
+  "subcategory": "Serverless compute for containers",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Fargate",
+          "ref": "https://aws.amazon.com/fargate/",
+          "icon": "Arch_AWS-Fargate_64.png"
+        },
+        {
+          "name": "AWS Proton",
+          "ref": "https://aws.amazon.com/proton/",
+          "icon": "Arch_AWS-Proton_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Container Instances",
+          "ref": "https://azure.microsoft.com/services/container-instances/",
+          "icon": "Azure Container Service.png"
+        },
+        {
+          "name": "Azure Container Apps",
+          "ref": "https://azure.microsoft.com/en-us/services/container-apps/",
+          "icon": "Azure Container Service.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Cloud Run",
+          "ref": "https://cloud.google.com/run",
+          "icon": "Cloud-Run.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Code Engine",
+          "ref": "https://cloud.ibm.com/codeengine",
+          "icon": "codeEngineBright.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Container Instance",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cci.html",
+          "icon": "cci.png"
+        }
+      ]
+    }
+  ]
+}

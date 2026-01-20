@@ -1,0 +1,79 @@
+{
+  "category": "Application Services",
+  "subcategory": "Notification Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon SNS",
+          "ref": "https://aws.amazon.com/sns/",
+          "icon": "Mobile-Services_AmazonSNS.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Notification Hubs",
+          "ref": "https://azure.microsoft.com/en-us/services/notification-hubs/",
+          "icon": "Azure Notification Hubs.png"
+        },
+        {
+          "name": "Service Bus",
+          "ref": "https://azure.microsoft.com/en-us/products/service-bus/",
+          "icon": "Azure Service Bus.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Firebase Cloud Messaging",
+          "ref": "https://firebase.google.com/docs/cloud-messaging/",
+          "icon": "Google-Cloud-Platform.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Event Notifications",
+          "ref": "https://cloud.ibm.com/catalog/services/event-notifications",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Notifications",
+          "ref": "https://www.oracle.com/devops/notifications/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Short Message Service (SMS)",
+          "ref": "https://www.alibabacloud.com/product/short-message-service",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Simple Message Notification",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/smn.html",
+          "icon": "smn.png"
+        },
+        {
+          "name": "Message & SMS",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/msgsms.html",
+          "icon": "msgsms.png"
+        }
+      ]
+    }
+  ]
+}

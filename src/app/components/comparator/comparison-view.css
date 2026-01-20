@@ -1,0 +1,11 @@
+.p-dropdown,
+.p-inputtext {
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .p-dropdown,
+  .p-inputtext {
+    width: auto;
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "Management Tools",
+  "subcategory": "Resource / Configuration Inventory",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Config",
+          "ref": "https://aws.amazon.com/config/",
+          "icon": "Management-Tools_AWSConfig.png"
+        },
+        {
+          "name": "AWS License Manager",
+          "ref": "https://aws.amazon.com/license-manager/",
+          "icon": "Arch_AWS-License-Manager_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure portal (audit logs)",
+          "ref": null,
+          "icon": "Azure Management Portal.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Security Scanner",
+          "ref": null,
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Cloud Data Loss Prevention Api",
+          "ref": "https://cloud.google.com/dlp/",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Access Transparency (Beta)",
+          "ref": "https://cloud.google.com/access-transparency/",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "App Configuration",
+          "ref": "https://cloud.ibm.com/catalog/services/app-configuration",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Governance Services",
+          "ref": "https://cloud.oracle.com/en_US/governance",
+          "icon": "service-governance.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba Log Service",
+          "ref": "https://www.alibabacloud.com/product/log-service",
+          "icon": "log-service.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Huawei Cloud Config",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/rms.html",
+          "icon": "cloud.png"
+        },
+        {
+          "name": "Resource Access Manager",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ram.html",
+          "icon": "costMgmt.png"
+        }
+      ]
+    }
+  ]
+}

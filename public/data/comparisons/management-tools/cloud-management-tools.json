@@ -1,0 +1,149 @@
+{
+  "category": "Management Tools",
+  "subcategory": "Cloud Management Tools",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Command Line Interface",
+          "ref": "https://aws.amazon.com/cli/",
+          "icon": "Arch_AWS-Command-Line-Interface_64.png"
+        },
+        {
+          "name": "AWS CloudShell",
+          "ref": "https://aws.amazon.com/cloudshell/",
+          "icon": "Arch_AWS-CloudShell_64.png"
+        },
+        {
+          "name": "AWS Management Console",
+          "ref": "https://aws.amazon.com/console/",
+          "icon": "Arch_AWS-Management-Console_64.png"
+        },
+        {
+          "name": "AWS Console Mobile Application",
+          "ref": "https://aws.amazon.com/console/mobile/",
+          "icon": "Arch_AWS-Console-Mobile-Application_64.png"
+        },
+        {
+          "name": "AWS Tools & SDKs",
+          "ref": "https://aws.amazon.com/tools/",
+          "icon": "Arch_AWS-Tools-and-SDKs_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Command Line Interface",
+          "ref": null,
+          "icon": "Microsoft Azure.png"
+        },
+        {
+          "name": "Azure Powershell",
+          "ref": "https://docs.microsoft.com/powershell/azure/overview?view=azurermps-6.3.0",
+          "icon": "Microsoft Azure.png"
+        },
+        {
+          "name": "Azure Management Console",
+          "ref": null,
+          "icon": "Azure Management Portal.png"
+        },
+        {
+          "name": "Azure Cloud Shell",
+          "ref": "https://azure.microsoft.com/features/cloud-shell/",
+          "icon": "Azure Management Portal.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Shell",
+          "ref": "https://cloud.google.com/shell/",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Cloud Console",
+          "ref": "https://cloud.google.com/cloud-console/",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Billing API",
+          "ref": "https://cloud.google.com/billing/docs/",
+          "icon": "Generic-GCP.png"
+        },
+        {
+          "name": "Cloud APIs",
+          "ref": "https://cloud.google.com/apis/",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud CLI",
+          "ref": "https://www.ibm.com/cloud/cli",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud Shell",
+          "ref": "https://www.ibm.com/cloud/cloud-shell",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud Billing and Usage",
+          "ref": "https://cloud.ibm.com/docs/billing-usage",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud API & SDK",
+          "ref": "https://cloud.ibm.com/docs?tab=api-docs",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "OCI CLI",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/API/Concepts/cliconcepts.htm",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Cloud Shell",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/API/Concepts/cloudshellintro.htm",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Management Console",
+          "ref": null,
+          "icon": "oracle.png"
+        },
+        {
+          "name": "REST API",
+          "ref": "https://docs.oracle.com/en-us/iaas/api/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba Cloud CLI",
+          "ref": "https://www.alibabacloud.com/help/doc-detail/66653.htm",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "API Explorer",
+          "ref": "https://console-intl.huaweicloud.com/apiexplorer/#/openapi/overview?locale=en-us",
+          "icon": "apig.png"
+        }
+      ]
+    }
+  ]
+}

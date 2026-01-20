@@ -1,0 +1,74 @@
+{
+  "category": "Mobile Services",
+  "subcategory": "Web API Management Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon API Gateway",
+          "ref": "https://aws.amazon.com/api-gateway/",
+          "icon": "Application-Services_AmazonAPIGateway.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure API Management",
+          "ref": null,
+          "icon": "Azure API Management.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Endpoints",
+          "ref": null,
+          "icon": "Cloud-Endpoints.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "API Connect",
+          "ref": "https://cloud.ibm.com/docs/services/apiconnect?topic=apiconnect-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "API Platform",
+          "ref": "https://www.oracle.com/integration/api-platform/",
+          "icon": "APIManager.png"
+        },
+        {
+          "name": "Apiary",
+          "ref": "https://docs.oracle.com/cloud/apiary/index.html",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "API Gateway",
+          "ref": "https://www.alibabacloud.com/product/api-gateway",
+          "icon": "API.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "API Gateway",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/apig.html",
+          "icon": "apig.png"
+        }
+      ]
+    }
+  ]
+}

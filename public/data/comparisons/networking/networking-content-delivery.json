@@ -1,0 +1,74 @@
+{
+  "category": "Networking",
+  "subcategory": "Networking & Content Delivery",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Route 53",
+          "ref": "https://aws.amazon.com/route53/",
+          "icon": "Networking_AmazonRoute53.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure DNS",
+          "ref": "https://azure.microsoft.com/services/dns/",
+          "icon": "Azure DNS.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud DNS",
+          "ref": "https://cloud.google.com/dns/",
+          "icon": "Cloud-DNS.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Internet Services",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/cis?topic=cis-about-ibm-cloud-internet-services-cis",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "DNS Services",
+          "ref": "https://cloud.ibm.com/catalog/services/dns-services",
+          "icon": "dns_svcs_icon.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle DNS",
+          "ref": "https://www.oracle.com/cloud/networking/dns/",
+          "icon": "EdgeServices.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba Cloud DNS",
+          "ref": "https://www.alibabacloud.com/product/dns",
+          "icon": "DNS.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Domain Name Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dns.html",
+          "icon": "dns.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "category": "Disaster Recovery Services",
+  "subcategory": "Automated Disaster Recovery Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Disaster Recovery",
+          "ref": "https://aws.amazon.com/disaster-recovery/",
+          "icon": "aws.png"
+        },
+        {
+          "name": "AWS Backup",
+          "ref": "https://aws.amazon.com/backint-agent/",
+          "icon": "Arch_AWS-Backint-Agent_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Site Recovery",
+          "ref": "https://azure.microsoft.com/services/site-recovery/",
+          "icon": "Azure Site Recovery.png"
+        },
+        {
+          "name": "Azure Backup",
+          "ref": "https://azure.microsoft.com/services/backup/",
+          "icon": "Azure Backup.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Database Backup",
+          "ref": "https://cloud.oracle.com/en_US/database-backup/features",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba Disaster Recovery",
+          "ref": "https://www.alibabacloud.com/solutions/hosting/Disaster-Recovery",
+          "icon": "alibaba.png"
+        },
+        {
+          "name": "Hybrid Backup Recovery",
+          "ref": "https://www.alibabacloud.com/product/hbr",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Backup and Recovery",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cbr.html",
+          "icon": "cbr.png"
+        },
+        {
+          "name": "Storage Disaster Recovery Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/sdrs.html",
+          "icon": "sdrs.png"
+        }
+      ]
+    }
+  ]
+}

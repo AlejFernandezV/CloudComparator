@@ -1,0 +1,74 @@
+{
+  "category": "Networking & Content Delivery",
+  "subcategory": "Private Connectivity",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Direct Connect",
+          "ref": "https://aws.amazon.com/directconnect/",
+          "icon": "Networking_AWSDirectConnect.png"
+        },
+        {
+          "name": "AWS Private Link",
+          "ref": "https://aws.amazon.com/about-aws/whats-new/2018/04/introducing-aws-privatelink-in-the-eu-paris-region/",
+          "icon": "Networking_AWSDirectConnect.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Express Route",
+          "ref": "https://azure.microsoft.com/services/expressroute/",
+          "icon": "Azure ExpressRoute.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Hybrid Connectivity",
+          "ref": "https://cloud.google.com/hybrid-connectivity",
+          "icon": "Cloud-Interconnect.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Direct Link",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/direct-link?topic=direct-link-overview-of-direct-link-offerings",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure FastConnect",
+          "ref": "https://www.oracle.com/cloud/networking/fastconnect/",
+          "icon": "service-fastconnect.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Express Connect",
+          "ref": "https://www.alibabacloud.com/product/express-connect",
+          "icon": "expressconnect.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Direct Connect",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dc.html",
+          "icon": "dc.png"
+        }
+      ]
+    }
+  ]
+}

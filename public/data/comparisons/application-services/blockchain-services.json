@@ -1,0 +1,89 @@
+{
+  "category": "Application Services",
+  "subcategory": "Blockchain Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Managed Blockchain",
+          "ref": "https://aws.amazon.com/managed-blockchain/",
+          "icon": "none.png"
+        },
+        {
+          "name": "Amazon Quantum Ledger Database (QLDB)",
+          "ref": "https://aws.amazon.com/qldb/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Blockchain",
+          "ref": "https://azure.microsoft.com/solutions/blockchain/",
+          "icon": "Azure subscription.png"
+        },
+        {
+          "name": "Blockchain Workbench",
+          "ref": "https://azure.microsoft.com/features/blockchain-workbench/",
+          "icon": "Azure subscription.png"
+        },
+        {
+          "name": "Azure Blockchain Tokens",
+          "ref": "https://azure.microsoft.com/services/blockchain-tokens/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Blockchain Platform",
+          "ref": "https://cloud.ibm.com/docs/services/blockchain?topic=blockchain-ibp-console-overview#ibp-console-overview",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Quantum Services",
+          "ref": "https://cloud.ibm.com/quantum",
+          "icon": "CloudQuantumServices.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Blockchain",
+          "ref": "https://www.oracle.com/blockchain/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Blockchain as a Service",
+          "ref": "https://www.alibabacloud.com/products/baas",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Blockchain Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/bcs.html",
+          "icon": "bcs.png"
+        }
+      ]
+    }
+  ]
+}

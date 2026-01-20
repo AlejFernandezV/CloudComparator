@@ -1,0 +1,84 @@
+{
+  "category": "Hybrid Cloud",
+  "subcategory": "Hybrid Cloud",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Outposts",
+          "ref": "https://aws.amazon.com/outposts/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Arc",
+          "ref": "https://azure.microsoft.com/services/azure-arc/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Anthos",
+          "ref": "https://cloud.google.com/anthos",
+          "icon": "Anthos_icon.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Satellite",
+          "ref": "https://cloud.ibm.com/docs/satellite?topic=satellite-getting-started",
+          "icon": "none.png"
+        },
+        {
+          "name": "Secure Gateway",
+          "ref": "https://cloud.ibm.com/catalog/services/secure-gateway",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Exadata Cloud@Customer",
+          "ref": "https://www.oracle.com/engineered-systems/exadata/cloud-at-customer/",
+          "icon": "none.png"
+        },
+        {
+          "name": "Oracle Roving Edge Infrastructure",
+          "ref": "https://www.oracle.com/cloud/roving-edge-infrastructure/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Huawei Cloud Stack",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/huaweicloudstack.html",
+          "icon": "hcs.png"
+        },
+        {
+          "name": "CloudPond",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cloudpond.html",
+          "icon": "cloud.png"
+        }
+      ]
+    }
+  ]
+}

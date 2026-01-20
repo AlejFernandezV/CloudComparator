@@ -1,0 +1,84 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Hardware Based Security Module",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS CloudHSM",
+          "ref": "https://aws.amazon.com/cloudhsm/",
+          "icon": "Security-Identity_AWSCloudHSM.png"
+        },
+        {
+          "name": "AWS Secrets Manager",
+          "ref": "https://aws.amazon.com/secrets-manager/",
+          "icon": "Security-Identity_AWSCloudHSM.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Key Vault",
+          "ref": "https://azure.microsoft.com/services/key-vault/",
+          "icon": "Azure Key Vault.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Key Management Service",
+          "ref": "https://cloud.google.com/kms/",
+          "icon": "Cloud-Platform-Security.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Key Protect",
+          "ref": "https://cloud.ibm.com/catalog/services/key-protect",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Cloud HSM",
+          "ref": "https://cloud.ibm.com/catalog/infrastructure/hardware-security-module",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Hyper Protect Crypto Services",
+          "ref": "https://cloud.ibm.com/catalog/services/hyper-protect-crypto-services",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Vault",
+          "ref": "https://www.oracle.com/security/cloud-security/key-management/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Key Management Service",
+          "ref": "https://www.alibabacloud.com/product/key-management-service",
+          "icon": "ram.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

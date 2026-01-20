@@ -1,0 +1,89 @@
+{
+  "category": "Compute",
+  "subcategory": "High Performance Computing",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "High Performance Computing",
+          "ref": "https://aws.amazon.com/hpc/",
+          "icon": "Arch_AWS-ParallelCluster_64.png"
+        },
+        {
+          "name": "AWS ParallelCluster",
+          "ref": "https://aws.amazon.com/hpc/parallelcluster/",
+          "icon": "Arch_AWS-ParallelCluster_64.png"
+        },
+        {
+          "name": "Elastic Fabric Adapter",
+          "ref": "https://aws.amazon.com/hpc/efa/",
+          "icon": "Arch_Elastic-Fabric-Adapter_64.png"
+        },
+        {
+          "name": "NICE DCV",
+          "ref": "https://aws.amazon.com/hpc/dcv/",
+          "icon": "Arch_NICE-DCV_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure High Performance Compute",
+          "ref": "https://azure.com/hpc/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "High performance computing",
+          "ref": "https://cloud.google.com/solutions/hpc",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Spectrum LSF",
+          "ref": "https://cloud.ibm.com/catalog/content/terraform-1623200063-71606cab-c6e1-4f95-a47a-2ce541dcbed8-global",
+          "icon": "Spectrum_icon.png"
+        },
+        {
+          "name": "IBM Spectrum Symphony",
+          "ref": "https://cloud.ibm.com/catalog/content/terraform-1627942334-78300480-b376-4185-9812-b7ae00d82765-global",
+          "icon": "Symphony_icon.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Dedicated Virtual Machine Hosts",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/Compute/Concepts/dedicatedvmhosts.htm",
+          "icon": "compute.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "High Performance Computing",
+          "ref": "https://www.huaweicloud.com/intl/en-us/solution/highperformance/",
+          "icon": "ecs.png"
+        }
+      ]
+    }
+  ]
+}

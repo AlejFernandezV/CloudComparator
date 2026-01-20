@@ -1,0 +1,79 @@
+{
+  "category": "Migration Services",
+  "subcategory": "Large Scale Data Transfer Solution (Terabyte Scale)",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Snowcone",
+          "ref": "https://aws.amazon.com/snowcone/",
+          "icon": "Arch_AWS-Snowcone_64.png"
+        },
+        {
+          "name": "AWS Snowball Edge Compute Optimized",
+          "ref": "https://aws.amazon.com/snowball/",
+          "icon": "Arch_AWS-Snowball-Edge_64.png"
+        },
+        {
+          "name": "AWS DataSync",
+          "ref": "https://aws.amazon.com/datasync/",
+          "icon": "Arch_AWS-DataSync_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Data Box",
+          "ref": "https://azure.microsoft.com/en-us/services/databox/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Transfer Appliance",
+          "ref": "https://cloud.google.com/transfer-appliance/",
+          "icon": "Generic-GCP.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Mass Data Migration Service",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/mass-data-migration?topic=mass-data-migration-about",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Data Transfer Services - Storage applicance import",
+          "ref": "https://cloud.oracle.com/en_US/storage/data-transfer-services/features",
+          "icon": "storage.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Data Transport",
+          "ref": "https://www.alibabacloud.com/product/data-transport",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Express Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/des.html",
+          "icon": "des.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Big Data Query as a Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Athena",
+          "ref": "https://aws.amazon.com/athena/",
+          "icon": "aws.png"
+        },
+        {
+          "name": "AWS Lake Formation",
+          "ref": "https://aws.amazon.com/lake-formation/",
+          "icon": "Arch_AWS-Lake-Formation_64.png"
+        },
+        {
+          "name": "Amazon HealthLake (Preview)",
+          "ref": "https://aws.amazon.com/healthlake/",
+          "icon": "Arch_Amazon-HealthLake_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Data Lake Analytics",
+          "ref": "https://azure.microsoft.com/services/data-lake-analytics/",
+          "icon": "Azure Data Lake Analytics.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "BigQuery",
+          "ref": "https://cloud.google.com/bigquery/",
+          "icon": "BigQuery.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "SQL Query",
+          "ref": "https://cloud.ibm.com/docs/services/sql-query?topic=sql-query-overview",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Big Data SQL Cloud Service",
+          "ref": "https://www.oracle.com/big-data/big-data-sql/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "E-MapReduce Service",
+          "ref": "https://www.alibabacloud.com/product/e-mapreduce",
+          "icon": "emr.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Lake Insight",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dli.html",
+          "icon": "DLI.png"
+        }
+      ]
+    }
+  ]
+}

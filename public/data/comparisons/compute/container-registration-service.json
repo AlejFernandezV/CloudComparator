@@ -1,0 +1,69 @@
+{
+  "category": "Compute",
+  "subcategory": "Container Registration Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Elastic Container Registry (ECR)",
+          "ref": "https://aws.amazon.com/ecr/",
+          "icon": "Arch_Amazon-Elastic-Container-Registry_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Container Registry ",
+          "ref": "https://azure.microsoft.com/services/container-registry/",
+          "icon": "Microsoft Azure.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Artifact Registry",
+          "ref": "https://cloud.google.com/artifact-registry/",
+          "icon": "artifact-registry.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Container Registry",
+          "ref": "https://www.ibm.com/cloud/container-registry",
+          "icon": "registry_icon.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Registry",
+          "ref": "https://cloud.oracle.com/containers/registry",
+          "icon": "containerregistry.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Container Registry",
+          "ref": "https://www.alibabacloud.com/product/container-registry",
+          "icon": "ContainerServi.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Software Repository for Container",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/swr.html",
+          "icon": "swr.png"
+        }
+      ]
+    }
+  ]
+}

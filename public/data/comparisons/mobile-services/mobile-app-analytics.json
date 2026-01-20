@@ -1,0 +1,74 @@
+{
+  "category": "Mobile Services",
+  "subcategory": "Mobile App Analytics",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Pinpoint",
+          "ref": "https://aws.amazon.com/pinpoint/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Visual Studio App Center",
+          "ref": "https://azure.microsoft.com/en-us/services/app-center/",
+          "icon": "Microsoft Flow.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Firebase Analytics",
+          "ref": "https://firebase.google.com/docs/analytics/",
+          "icon": "Blue-Hexagon.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Mobile Cloud Service",
+          "ref": "https://cloud.oracle.com/mobile",
+          "icon": "mobile.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "ServiceStage",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/servicestage.html",
+          "icon": "ServiceStage.png"
+        },
+        {
+          "name": "HMS Core",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/HMS.html",
+          "icon": "cloud.png"
+        }
+      ]
+    }
+  ]
+}

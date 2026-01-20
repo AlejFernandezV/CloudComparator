@@ -1,0 +1,74 @@
+{
+  "category": "Compute",
+  "subcategory": "Auto Scaling",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Auto Scaling",
+          "ref": "https://aws.amazon.com/ec2/autoscaling/",
+          "icon": "Arch_Amazon-EC2-Auto-Scaling_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Autoscale",
+          "ref": "https://azure.microsoft.com/features/autoscale/",
+          "icon": "Azure App Service - Web App (was Websites).png"
+        },
+        {
+          "name": "Virtual Machine Scale Sets",
+          "ref": "https://docs.microsoft.com/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-overview",
+          "icon": "Azure VM Scale Set.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Auto Scaler",
+          "ref": "https://cloud.google.com/compute/docs/autoscaler/",
+          "icon": "Blue-Hexagon.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Auto Scaling",
+          "ref": "https://www.ibm.com/cloud/auto-scaling",
+          "icon": "auto-scaling.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Autoscaling Instance Pools",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/Compute/Concepts/instancemanagement.htm",
+          "icon": "instancepools.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Auto Scaling",
+          "ref": "https://www.alibabacloud.com/product/auto-scaling",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Auto Scaling",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/as.html",
+          "icon": "as.png"
+        }
+      ]
+    }
+  ]
+}

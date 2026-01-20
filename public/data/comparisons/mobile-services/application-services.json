@@ -1,0 +1,124 @@
+{
+  "category": "Mobile Services",
+  "subcategory": "Application Services",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Step Functions",
+          "ref": "https://aws.amazon.com/step-functions/",
+          "icon": "Arch_AWS-Step-Functions_64.png"
+        },
+        {
+          "name": "Amazon EventBridge",
+          "ref": "https://aws.amazon.com/eventbridge/",
+          "icon": "Arch_Amazon-EventBridge_64.png"
+        },
+        {
+          "name": "Amazon AppFlow",
+          "ref": "https://aws.amazon.com/appflow/",
+          "icon": "Arch_Amazon-AppFlow_64.png"
+        },
+        {
+          "name": "Amazon Managed Workflows for Apache Airflow (MWAA)",
+          "ref": "https://aws.amazon.com/managed-workflows-for-apache-airflow/",
+          "icon": "Arch_Amazon-Managed-Workflows-for-Apache-Airflow_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Microsoft Flow",
+          "ref": "https://flow.microsoft.com/",
+          "icon": "Microsoft Flow.png"
+        },
+        {
+          "name": "Logic Apps",
+          "ref": "https://azure.microsoft.com/services/logic-apps/",
+          "icon": "Azure App Service - Logic App.png"
+        },
+        {
+          "name": "Azure Functions",
+          "ref": "https://azure.microsoft.com/services/functions/",
+          "icon": "Azure Functions.png"
+        },
+        {
+          "name": "Event Grid",
+          "ref": "https://azure.microsoft.com/services/event-grid/",
+          "icon": "Azure Event Grid.png"
+        },
+        {
+          "name": "Azure App Service WebJobs",
+          "ref": null,
+          "icon": "Azure WebApp - WebJobs.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Workflows",
+          "ref": "https://cloud.google.com/workflows",
+          "icon": "workflows.png"
+        },
+        {
+          "name": "EventArc",
+          "ref": "https://cloud.google.com/eventarc",
+          "icon": "Eventarc.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Functions",
+          "ref": "https://www.ibm.com/cloud/functions",
+          "icon": "ibm-cloud-functions.png"
+        },
+        {
+          "name": "IBM Cloud Code Engine",
+          "ref": "https://cloud.ibm.com/codeengine",
+          "icon": "codeEngineBright.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Application Express (APEX)",
+          "ref": "https://www.oracle.com/application-development/apex/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Visual Builder",
+          "ref": "https://www.oracle.com/application-development/visual-builder/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Visual Builder Studio",
+          "ref": "https://www.oracle.com/application-development/visual-builder-studio/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    }
+  ]
+}

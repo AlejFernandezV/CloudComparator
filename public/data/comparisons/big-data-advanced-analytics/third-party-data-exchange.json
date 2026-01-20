@@ -1,0 +1,69 @@
+{
+  "category": "Big Data & Advanced Analytics",
+  "subcategory": "Third Party Data Exchange",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Data Exchange",
+          "ref": "https://aws.amazon.com/data-exchange/",
+          "icon": "Arch_AWS-Data-Exchange_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Data Share",
+          "ref": "https://docs.microsoft.com/azure/data-share/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Analytics Hub (Preview)",
+          "ref": "https://cloud.google.com/analytics-hub",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Data Ingestion Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dis.html",
+          "icon": "dis.png"
+        }
+      ]
+    }
+  ]
+}

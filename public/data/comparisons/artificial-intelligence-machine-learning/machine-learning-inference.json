@@ -1,0 +1,69 @@
+{
+  "category": "Artificial Intelligence / Machine Learning",
+  "subcategory": "Machine Learning Inference",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Elastic Inference",
+          "ref": "https://aws.amazon.com/machine-learning/elastic-inference/",
+          "icon": "Arch_Amazon-Elastic-Inference_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Vertex AI Predictions",
+          "ref": "https://cloud.google.com/vertex-ai",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "ModelArts",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/modelarts.html",
+          "icon": "ModelArts.png"
+        }
+      ]
+    }
+  ]
+}

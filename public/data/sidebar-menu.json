@@ -1,0 +1,590 @@
+[
+  {
+    "name": "Compute",
+    "icon": "pi pi-fw pi-desktop",
+    "items": [
+      {
+        "name": "Shared Web hosting",
+        "path": "compute/shared-web-hosting"
+      },
+      {
+        "name": "Virtual Server",
+        "path": "compute/virtual-server"
+      },
+      {
+        "name": "Bare Metal Server",
+        "path": "compute/bare-metal-server"
+      },
+      {
+        "name": "VMware",
+        "path": "compute/vmware"
+      },
+      {
+        "name": "Virtual Dedicated Host",
+        "path": "compute/virtual-dedicated-host"
+      },
+      {
+        "name": "High Performance Computing",
+        "path": "compute/high-performance-computing"
+      },
+      {
+        "name": "Container Registration Service",
+        "path": "compute/container-registration-service"
+      },
+      {
+        "name": "Container Management Service",
+        "path": "compute/container-management-service"
+      },
+      {
+        "name": "Serverless compute for containers",
+        "path": "compute/serverless-compute-for-containers"
+      },
+      {
+        "name": "Serverless container platform",
+        "path": "compute/serverless-container-platform"
+      },
+      {
+        "name": "Micro Services App Development Platform",
+        "path": "compute/micro-services-app-development-platform"
+      },
+      {
+        "name": "Serverless app repository",
+        "path": "compute/serverless-app-repository"
+      },
+      {
+        "name": "Virtual Private Servers",
+        "path": "compute/virtual-private-servers"
+      },
+      {
+        "name": "Auto Scaling",
+        "path": "compute/auto-scaling"
+      },
+      {
+        "name": "Batch Jobs",
+        "path": "compute/batch-jobs"
+      },
+      {
+        "name": "App Development/ Deployment (Java /.Net /PHP /Python)",
+        "path": "compute/app-development-deployment-java-net-php-python"
+      },
+      {
+        "name": "Event Driven Computing",
+        "path": "compute/event-driven-computing"
+      }
+    ]
+  },
+  {
+    "name": "Storage",
+    "icon": "pi pi-fw pi-inbox",
+    "items": [
+      {
+        "name": "Object Storage",
+        "path": "storage/object-storage"
+      },
+      {
+        "name": "Virtual Machine Disk Storage",
+        "path": "storage/virtual-machine-disk-storage"
+      },
+      {
+        "name": "File Storage (SMB Compatible)",
+        "path": "storage/file-storage-smb-compatible"
+      },
+      {
+        "name": "Long Term Cold Storage",
+        "path": "storage/long-term-cold-storage"
+      },
+      {
+        "name": "Hybrid Storage/Storage Gateway",
+        "path": "storage/hybrid-storage-storage-gateway"
+      }
+    ]
+  },
+  {
+    "name": "Database",
+    "icon": "pi pi-fw pi-database",
+    "items": [
+      {
+        "name": "Relational Database Management Service",
+        "path": "database/relational-database-management-service"
+      },
+      {
+        "name": "Non Relational Database Management Service",
+        "path": "database/non-relational-database-management-service"
+      },
+      {
+        "name": "Timeseries Database",
+        "path": "database/timeseries-database"
+      },
+      {
+        "name": "Graph Database",
+        "path": "database/graph-database"
+      },
+      {
+        "name": "In-Memory Data Store",
+        "path": "database/in-memory-data-store"
+      },
+      {
+        "name": "Data Warehousing",
+        "path": "database/data-warehousing"
+      }
+    ]
+  },
+  {
+    "name": "Migration Services",
+    "icon": "pi pi-fw pi-arrow-right-arrow-left",
+    "items": [
+      {
+        "name": "Database Migration Services",
+        "path": "migration-services/database-migration-services"
+      },
+      {
+        "name": "Server Migration Services",
+        "path": "migration-services/server-migration-services"
+      },
+      {
+        "name": "Small Scale Data Transfer Service",
+        "path": "migration-services/small-scale-data-transfer-service"
+      },
+      {
+        "name": "Large Scale Data Transfer Solution (Petabyte Scale)",
+        "path": "migration-services/large-scale-data-transfer-solution-petabyte-scale"
+      },
+      {
+        "name": "Large Scale Data Transfer Solution (Terabyte Scale)",
+        "path": "migration-services/large-scale-data-transfer-solution-terabyte-scale"
+      },
+      {
+        "name": "Large Scale Data Transfer Solution (Exabyte Scale)",
+        "path": "migration-services/large-scale-data-transfer-solution-exabyte-scale"
+      }
+    ]
+  },
+  {
+    "name": "Application Discovery Services",
+    "icon": "pi pi-fw pi-search",
+    "items": [
+      {
+        "name": "Application Discovery Services",
+        "path": "application-discovery-services/application-discovery-services"
+      }
+    ]
+  },
+  {
+    "name": "Networking & Content Delivery",
+    "icon": "pi pi-fw pi-share-alt",
+    "items": [
+      {
+        "name": "Virtual Networking",
+        "path": "networking-content-delivery/virtual-networking"
+      },
+      {
+        "name": "Virtual Network Connectivity",
+        "path": "networking-content-delivery/virtual-network-connectivity"
+      },
+      {
+        "name": "Network Gateway",
+        "path": "networking-content-delivery/network-gateway"
+      },
+      {
+        "name": "Content Delivery Network",
+        "path": "networking-content-delivery/content-delivery-network"
+      },
+      {
+        "name": "Private Connectivity",
+        "path": "networking-content-delivery/private-connectivity"
+      },
+      {
+        "name": "Load Balancers",
+        "path": "networking-content-delivery/load-balancers"
+      }
+    ]
+  },
+  {
+    "name": "Networking",
+    "icon": "pi pi-fw pi-globe",
+    "items": [
+      {
+        "name": "Networking & Content Delivery",
+        "path": "networking/networking-content-delivery"
+      },
+      {
+        "name": "Global Traffic Management",
+        "path": "networking/global-traffic-management"
+      }
+    ]
+  },
+  {
+    "name": "Hybrid Cloud",
+    "icon": "pi pi-fw pi-clone",
+    "items": [
+      {
+        "name": "Hybrid Cloud",
+        "path": "hybrid-cloud/hybrid-cloud"
+      }
+    ]
+  },
+  {
+    "name": "Developer Tools",
+    "icon": "pi pi-fw pi-code",
+    "items": [
+      {
+        "name": "Cloud Software Development Kit",
+        "path": "developer-tools/cloud-software-development-kit"
+      }
+    ]
+  },
+  {
+    "name": "Management Tools",
+    "icon": "pi pi-fw pi-sliders-h",
+    "items": [
+      {
+        "name": "Server Management Services",
+        "path": "management-tools/server-management-services"
+      },
+      {
+        "name": "Cloud Deployment Templates/ Infra as Code",
+        "path": "management-tools/cloud-deployment-templates-infra-as-code"
+      },
+      {
+        "name": "Logging & Monitoring",
+        "path": "management-tools/logging-monitoring"
+      },
+      {
+        "name": "Resource / Configuration Inventory",
+        "path": "management-tools/resource-configuration-inventory"
+      },
+      {
+        "name": "Server Automation",
+        "path": "management-tools/server-automation"
+      },
+      {
+        "name": "Cloud Cost / Performance / Security Advisor",
+        "path": "management-tools/cloud-cost-performance-security-advisor"
+      },
+      {
+        "name": "Alerts and Remediation Guidance Service",
+        "path": "management-tools/alerts-and-remediation-guidance-service"
+      },
+      {
+        "name": "Cloud Management Tools",
+        "path": "management-tools/cloud-management-tools"
+      },
+      {
+        "name": "Automated Infra Management Services",
+        "path": "management-tools/automated-infra-management-services"
+      }
+    ]
+  },
+  {
+    "name": "Disaster Recovery Services",
+    "icon": "pi pi-fw pi-history",
+    "items": [
+      {
+        "name": "Automated Disaster Recovery Services",
+        "path": "disaster-recovery-services/automated-disaster-recovery-services"
+      }
+    ]
+  },
+  {
+    "name": "Security, Identity & Compliance",
+    "icon": "pi pi-fw pi-shield",
+    "items": [
+      {
+        "name": "Identity & Access Management",
+        "path": "security-identity-compliance/identity-access-management"
+      },
+      {
+        "name": "Customer Identity and Access Management",
+        "path": "security-identity-compliance/customer-identity-and-access-management"
+      },
+      {
+        "name": "Cloud Security Assesment Service",
+        "path": "security-identity-compliance/cloud-security-assesment-service"
+      },
+      {
+        "name": "Secured Socket Layer (SSL) Certificates",
+        "path": "security-identity-compliance/secured-socket-layer-ssl-certificates"
+      },
+      {
+        "name": "Hardware Based Security Module",
+        "path": "security-identity-compliance/hardware-based-security-module"
+      },
+      {
+        "name": "Directory Services",
+        "path": "security-identity-compliance/directory-services"
+      },
+      {
+        "name": "Key Management Services",
+        "path": "security-identity-compliance/key-management-services"
+      },
+      {
+        "name": "Consolidated Management of Multiple Cloud Accounts",
+        "path": "security-identity-compliance/consolidated-management-of-multiple-cloud-accounts"
+      },
+      {
+        "name": "DDos Protection Service",
+        "path": "security-identity-compliance/ddos-protection-service"
+      },
+      {
+        "name": "Web Application Firewall",
+        "path": "security-identity-compliance/web-application-firewall"
+      },
+      {
+        "name": "Security & Compliance Service",
+        "path": "security-identity-compliance/security-compliance-service"
+      },
+      {
+        "name": "Sensitive Data discovery and protection",
+        "path": "security-identity-compliance/sensitive-data-discovery-and-protection"
+      }
+    ]
+  },
+  {
+    "name": "Big Data & Advanced Analytics",
+    "icon": "pi pi-fw pi-chart-bar",
+    "items": [
+      {
+        "name": "Big Data Query as a Service",
+        "path": "big-data-advanced-analytics/big-data-query-as-a-service"
+      },
+      {
+        "name": "Big Data Managed Cluster as a Service",
+        "path": "big-data-advanced-analytics/big-data-managed-cluster-as-a-service"
+      },
+      {
+        "name": "Cloud Search",
+        "path": "big-data-advanced-analytics/cloud-search"
+      },
+      {
+        "name": "Streaming Service",
+        "path": "big-data-advanced-analytics/streaming-service"
+      },
+      {
+        "name": "Data Warehouse",
+        "path": "big-data-advanced-analytics/data-warehouse"
+      },
+      {
+        "name": "Business Intelligence & Data Visualization",
+        "path": "big-data-advanced-analytics/business-intelligence-data-visualization"
+      },
+      {
+        "name": "Cloud ETL",
+        "path": "big-data-advanced-analytics/cloud-etl"
+      },
+      {
+        "name": "Third Party Data Exchange",
+        "path": "big-data-advanced-analytics/third-party-data-exchange"
+      },
+      {
+        "name": "Data Analytics Platform",
+        "path": "big-data-advanced-analytics/data-analytics-platform"
+      }
+    ]
+  },
+  {
+    "name": "Artificial Intelligence / Machine Learning",
+    "icon": "pi pi-fw pi-microchip-ai",
+    "items": [
+      {
+        "name": "Language Processing AI",
+        "path": "artificial-intelligence-machine-learning/language-processing-ai"
+      },
+      {
+        "name": "Machine Learning Frameworks",
+        "path": "artificial-intelligence-machine-learning/machine-learning-frameworks"
+      },
+      {
+        "name": "Business analysis",
+        "path": "artificial-intelligence-machine-learning/business-analysis"
+      },
+      {
+        "name": "Machine Learning Inference",
+        "path": "artificial-intelligence-machine-learning/machine-learning-inference"
+      },
+      {
+        "name": "Intelligent Search / Search with ML",
+        "path": "artificial-intelligence-machine-learning/intelligent-search-search-with-ml"
+      }
+    ]
+  },
+  {
+    "name": "Artificial Intelligence",
+    "icon": "pi pi-fw pi-microchip-ai",
+    "items": [
+      {
+        "name": "Speech Recognition AI",
+        "path": "artificial-intelligence/speech-recognition-ai"
+      },
+      {
+        "name": "Image Recognition AI",
+        "path": "artificial-intelligence/image-recognition-ai"
+      },
+      {
+        "name": "Machine Learning",
+        "path": "artificial-intelligence/machine-learning"
+      }
+    ]
+  },
+  {
+    "name": "Mobile Services",
+    "icon": "pi pi-fw pi-mobile",
+    "items": [
+      {
+        "name": "Mobile App Development Services",
+        "path": "mobile-services/mobile-app-development-services"
+      },
+      {
+        "name": "Web API Management Service",
+        "path": "mobile-services/web-api-management-service"
+      },
+      {
+        "name": "Consolidated Mgmt of Multiple Cloud Accounts",
+        "path": "mobile-services/consolidated-mgmt-of-multiple-cloud-accounts"
+      },
+      {
+        "name": "Mobile App Testing Service",
+        "path": "mobile-services/mobile-app-testing-service"
+      },
+      {
+        "name": "Mobile App Software Development Toolkit",
+        "path": "mobile-services/mobile-app-software-development-toolkit"
+      },
+      {
+        "name": "Application Services",
+        "path": "mobile-services/application-services"
+      },
+      {
+        "name": "Mobile App Analytics",
+        "path": "mobile-services/mobile-app-analytics"
+      }
+    ]
+  },
+  {
+    "name": "Automated Cloud Management Service",
+    "icon": "pi pi-fw pi-bolt",
+    "items": [
+      {
+        "name": "Managed Cloud Services",
+        "path": "automated-cloud-management-service/managed-cloud-services"
+      }
+    ]
+  },
+  {
+    "name": "Application Services",
+    "icon": "pi pi-fw pi-th-large",
+    "items": [
+      {
+        "name": "API Management Service",
+        "path": "application-services/api-management-service"
+      },
+      {
+        "name": "Media Transcoders",
+        "path": "application-services/media-transcoders"
+      },
+      {
+        "name": "Queuing Services",
+        "path": "application-services/queuing-services"
+      },
+      {
+        "name": "Mobile Analytics",
+        "path": "application-services/mobile-analytics"
+      },
+      {
+        "name": "Email Services",
+        "path": "application-services/email-services"
+      },
+      {
+        "name": "Notification Services",
+        "path": "application-services/notification-services"
+      },
+      {
+        "name": "Blockchain Services",
+        "path": "application-services/blockchain-services"
+      },
+      {
+        "name": "Chatbot",
+        "path": "application-services/chatbot"
+      }
+    ]
+  },
+  {
+    "name": "Business Productivity",
+    "icon": "pi pi-fw pi-briefcase",
+    "items": [
+      {
+        "name": "Office Document Solutions",
+        "path": "business-productivity/office-document-solutions"
+      },
+      {
+        "name": "Desktop Application Streaming",
+        "path": "business-productivity/desktop-application-streaming"
+      },
+      {
+        "name": "Communications Service",
+        "path": "business-productivity/communications-service"
+      }
+    ]
+  },
+  {
+    "name": "Software MarketPlace",
+    "icon": "pi pi-fw pi-shopping-bag",
+    "items": [
+      {
+        "name": "Cloud Marketplace",
+        "path": "software-marketplace/cloud-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Internet of Things",
+    "icon": "pi pi-fw pi-cloud",
+    "items": [
+      {
+        "name": "IoT Platform",
+        "path": "internet-of-things/iot-platform"
+      },
+      {
+        "name": "IoT Development Solutions",
+        "path": "internet-of-things/iot-development-solutions"
+      },
+      {
+        "name": "IoT Analysis",
+        "path": "internet-of-things/iot-analysis"
+      },
+      {
+        "name": "IoT Hardware",
+        "path": "internet-of-things/iot-hardware"
+      }
+    ]
+  },
+  {
+    "name": "Game Development",
+    "icon": "pi pi-fw pi-wrench",
+    "items": [
+      {
+        "name": "Game Development",
+        "path": "game-development/game-development"
+      }
+    ]
+  },
+  {
+    "name": "Robotics Development",
+    "icon": "pi pi-fw pi-cog",
+    "items": [
+      {
+        "name": "Robotics Development",
+        "path": "robotics-development/robotics-development"
+      }
+    ]
+  },
+  {
+    "name": "Development & Testing",
+    "icon": "pi pi-fw pi-hammer",
+    "items": [
+      {
+        "name": "Development & Testing",
+        "path": "development-testing/development-testing"
+      }
+    ]
+  }
+]

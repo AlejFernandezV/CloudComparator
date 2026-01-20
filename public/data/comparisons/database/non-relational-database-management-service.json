@@ -1,0 +1,139 @@
+{
+  "category": "Database",
+  "subcategory": "Non Relational Database Management Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon DynamoDB",
+          "ref": "https://aws.amazon.com/dynamodb/",
+          "icon": "Arch_Amazon-DynamoDB_64.png"
+        },
+        {
+          "name": "Amazon DynamoDB Accelerator (DAX)",
+          "ref": "https://aws.amazon.com/dynamodb/dax/",
+          "icon": "Arch_Amazon-DynamoDB_64.png"
+        },
+        {
+          "name": "Amazon DocumentDB (with MongoDB compatibility)",
+          "ref": "https://aws.amazon.com/documentdb/",
+          "icon": "Arch_Amazon-DocumentDB_64.png"
+        },
+        {
+          "name": "Amazon Keyspaces (Apache Cassandra)",
+          "ref": "https://aws.amazon.com/keyspaces/",
+          "icon": "Arch_Amazon-Keyspaces_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure CosmosDB",
+          "ref": "https://docs.microsoft.com/azure/cosmos-db/",
+          "icon": "Azure DocumentDB.png"
+        },
+        {
+          "name": "Table Storage",
+          "ref": "https://azure.microsoft.com/services/storage/tables/",
+          "icon": "Azure Storage - Table.png"
+        },
+        {
+          "name": "Azure Time Series Insights",
+          "ref": "https://azure.microsoft.com/services/time-series-insights/",
+          "icon": "Azure DocumentDB.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Datastore",
+          "ref": "https://cloud.google.com/datastore/",
+          "icon": "Cloud-Datastore.png"
+        },
+        {
+          "name": "Cloud Firestore",
+          "ref": "https://cloud.google.com/firestore/",
+          "icon": "Cloud-Datastore.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Cloudant NoSQL DB",
+          "ref": "https://cloud.ibm.com/docs/services/Cloudant?topic=cloudant-overview",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Compose for JanusGraph",
+          "ref": "https://cloud.ibm.com/docs/services/ComposeForJanusGraph?topic=compose-for-janusgraph-about-compose-for-janusgraph",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "Databases for MongoDB",
+          "ref": "https://cloud.ibm.com/catalog/services/databases-for-mongodb",
+          "icon": "mongodb.svg"
+        },
+        {
+          "name": "Databases for etcd",
+          "ref": "https://cloud.ibm.com/databases/databases-for-etcd/create",
+          "icon": "etcd.svg"
+        },
+        {
+          "name": "Databases for DataStax",
+          "ref": "https://cloud.ibm.com/databases/databases-for-cassandra/create",
+          "icon": "datastax.svg"
+        },
+        {
+          "name": "Hyper Protect DBaaS for MongoDB",
+          "ref": "https://cloud.ibm.com/catalog/services/hyper-protect-dbaas-for-mongodb",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle NoSQL Database Cloud Service",
+          "ref": "https://www.oracle.com/database/nosql-cloud.html",
+          "icon": "NoSQL.png"
+        },
+        {
+          "name": "Oracle Autonomous JSON Database",
+          "ref": "https://www.oracle.com/autonomous-database/autonomous-json-database/",
+          "icon": "database.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Apsaradb for Mongodb",
+          "ref": "https://www.alibabacloud.com/product/apsaradb-for-mongodb",
+          "icon": "rds.png"
+        },
+        {
+          "name": "Table Store",
+          "ref": "https://www.alibabacloud.com/product/table-store",
+          "icon": "rds.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "GeminiDB",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/geminidb.html",
+          "icon": "database.png"
+        },
+        {
+          "name": "Document Database Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/dds.html",
+          "icon": "dcs.png"
+        }
+      ]
+    }
+  ]
+}

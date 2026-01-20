@@ -1,0 +1,60 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Security & Compliance Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Artifact",
+          "ref": "https://aws.amazon.com/artifact/",
+          "icon": "aws.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Security & Compliance",
+          "ref": "https://azure.microsoft.com/support/trust-center/",
+          "icon": "Azure Security Center.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Security Command Center (Alpha)",
+          "ref": "https://cloud.google.com/security-command-center/",
+          "icon": "Google-Cloud-Platform.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Security and Compliance Center",
+          "ref": "https://cloud.ibm.com/docs/security-compliance?topic=security-compliance-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Compliance Documents",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/ComplianceDocuments/Concepts/compliancedocsoverview.htm",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba Truster Center ",
+          "ref": "https://www.alibabacloud.com/trust-center",
+          "icon": "alibaba.png"
+        }
+      ]
+    }
+  ]
+}

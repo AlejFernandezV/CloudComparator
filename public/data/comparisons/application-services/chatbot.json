@@ -1,0 +1,79 @@
+{
+  "category": "Application Services",
+  "subcategory": "Chatbot",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Lex",
+          "ref": "https://aws.amazon.com/lex/",
+          "icon": "Arch_Amazon-Lex_64.png"
+        },
+        {
+          "name": "AWS Chatbot",
+          "ref": "https://aws.amazon.com/chatbot/",
+          "icon": "Arch_AWS-Chatbot_64.png"
+        },
+        {
+          "name": "Alexa for Business",
+          "ref": "https://aws.amazon.com/alexaforbusiness/",
+          "icon": "Arch_Alexa-For-Business_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Bot Service",
+          "ref": "https://azure.microsoft.com/services/bot-service/",
+          "icon": "Azure subscription.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Dialogflow",
+          "ref": "https://dialogflow.com/",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Watson Assistant",
+          "ref": "https://cloud.ibm.com/docs/services/assistant?topic=assistant-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Digital Assistant",
+          "ref": "https://www.oracle.com/chatbots/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Intelligent Service Robot",
+          "ref": "https://www.alibabacloud.com/product/bot",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Question Answering Bot",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cbsqa.html",
+          "icon": "cbsqa.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "category": "Networking & Content Delivery",
+  "subcategory": "Virtual Network Connectivity",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Transit Gateway",
+          "ref": "https://aws.amazon.com/transit-gateway/",
+          "icon": "Arch_AWS-Transit-Gateway_64.png"
+        },
+        {
+          "name": "AWS VPC peering",
+          "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-peering.html",
+          "icon": "Arch_Amazon-Virtual-Private-Cloud_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure VNet Peering",
+          "ref": "https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google VPC Peering",
+          "ref": "https://cloud.google.com/vpc/docs/vpc-peering/",
+          "icon": "vpc.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Transit Gateway",
+          "ref": "https://cloud.ibm.com/interconnectivity/transit/provision",
+          "icon": "App_Icon_Transit_SVG.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Dynamic Routing Gateway",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/Network/Tasks/managingDRGs.htm",
+          "icon": "drg.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "VPC Peering Connection",
+          "ref": "https://support.huaweicloud.com/intl/en-us/productdesc-vpc/vpc_Concepts_0011.html",
+          "icon": "vpc.png"
+        },
+        {
+          "name": "Cloud Connect",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cc.html",
+          "icon": "cc.png"
+        }
+      ]
+    }
+  ]
+}

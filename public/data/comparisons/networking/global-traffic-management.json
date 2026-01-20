@@ -1,0 +1,79 @@
+{
+  "category": "Networking",
+  "subcategory": "Global Traffic Management",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Route 53 Traffic Flow",
+          "ref": "https://aws.amazon.com/blogs/aws/new-route-53-traffic-flow/",
+          "icon": "Networking_AmazonRoute53.png"
+        },
+        {
+          "name": "AWS Global Accelerator",
+          "ref": "https://aws.amazon.com/global-accelerator/",
+          "icon": "Arch_AWS-Global-Accelerator_64.png"
+        },
+        {
+          "name": "AWS App Mesh",
+          "ref": "https://aws.amazon.com/app-mesh/",
+          "icon": "Arch_AWS-App-Mesh_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Traffic Manager",
+          "ref": "https://azure.microsoft.com/services/traffic-manager/",
+          "icon": "Azure Traffic Manager.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Internet Services",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/cis?topic=cis-about-ibm-cloud-internet-services-cis",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Traffic Management",
+          "ref": "https://www.oracle.com/cloud/networking/traffic-management.html",
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Global Accelerator",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ga.html",
+          "icon": "ga.png"
+        }
+      ]
+    }
+  ]
+}

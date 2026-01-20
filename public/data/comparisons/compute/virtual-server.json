@@ -1,0 +1,89 @@
+{
+  "category": "Compute",
+  "subcategory": "Virtual Server",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon EC2",
+          "ref": "https://aws.amazon.com/ec2/",
+          "icon": "Arch_Amazon-EC2_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Virtual Machine",
+          "ref": "https://docs.microsoft.com/azure/virtual-machines/",
+          "icon": "Azure Virtual Machine.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Compute Engine",
+          "ref": "https://cloud.google.com/compute/",
+          "icon": "Compute-Engine.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Classic Virtual Server",
+          "ref": "https://cloud.ibm.com/docs/vsi?topic=virtual-servers-about-public-virtual-servers",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "Virtual Server for VPC (x86 & s390x)",
+          "ref": "https://cloud.ibm.com/docs/vpc?topic=vpc-getting-started",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "Power Systems Virtual Servers",
+          "ref": "https://cloud.ibm.com/docs/infrastructure/power-iaas?topic=power-iaas-about-power-virtual-server",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "Hyper Protect Virtual Server (LinuxONE)",
+          "ref": "https://cloud.ibm.com/catalog/services/hyper-protect-virtual-server",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "Quantum Services",
+          "ref": "https://cloud.ibm.com/quantum",
+          "icon": "CloudQuantumServices.svg"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Compute,",
+          "ref": "https://www.oracle.com/cloud/compute/",
+          "icon": "compute.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Alibaba ECS",
+          "ref": "https://www.alibabacloud.com/product/ecs",
+          "icon": "ecs.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Elastic Cloud Server",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ecs.html",
+          "icon": "ecs.png"
+        }
+      ]
+    }
+  ]
+}

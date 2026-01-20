@@ -1,0 +1,69 @@
+{
+  "category": "Game Development",
+  "subcategory": "Game Development",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Lumberyard",
+          "ref": null,
+          "icon": "Game-Development_AmazonGameLift.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Visual Studio",
+          "ref": null,
+          "icon": "Visual Studio Team Services.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Watson Unity SDK",
+          "ref": "https://developer.ibm.com/open/projects/watson-developer-cloud-unity-sdk/",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "HMS Core",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/HMS.html",
+          "icon": "cloud.png"
+        }
+      ]
+    }
+  ]
+}

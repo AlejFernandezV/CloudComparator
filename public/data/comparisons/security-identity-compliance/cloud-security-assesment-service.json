@@ -1,0 +1,79 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Cloud Security Assesment Service",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Inspector",
+          "ref": "https://aws.amazon.com/inspector/",
+          "icon": "Security-Identity_AmazonInspector.png"
+        },
+        {
+          "name": "Guard Duty",
+          "ref": "https://aws.amazon.com/guardduty/",
+          "icon": "Security-Identity_AmazonInspector.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Security Center",
+          "ref": "https://azure.microsoft.com/services/security-center/",
+          "icon": "Azure Security Center.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Security and Compliance Center",
+          "ref": "https://cloud.ibm.com/docs/security-compliance?topic=security-compliance-getting-started",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Security Advisor",
+          "ref": "https://docs.oracle.com/en-us/iaas/Content/SecurityAdvisor/Concepts/securityadvisoroverview.htm",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Cloud Guard",
+          "ref": "https://www.oracle.com/security/cloud-security/cloud-guard/",
+          "icon": "oracle.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "SecMaster",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/secmaster.html",
+          "icon": "sm.png"
+        }
+      ]
+    }
+  ]
+}

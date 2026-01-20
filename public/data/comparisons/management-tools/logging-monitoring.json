@@ -1,0 +1,194 @@
+{
+  "category": "Management Tools",
+  "subcategory": "Logging & Monitoring",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon CloudWatch",
+          "ref": "https://aws.amazon.com/cloudwatch/",
+          "icon": "Management-Tools_AWSCloudFormation.png"
+        },
+        {
+          "name": "AWS CloudTrail",
+          "ref": "https://aws.amazon.com/cloudtrail/",
+          "icon": "Management-Tools_AWSCloudTrail.png"
+        },
+        {
+          "name": "AWS X-Ray",
+          "ref": "https://aws.amazon.com/xray/",
+          "icon": "Arch_AWS-X-Ray_64.png"
+        },
+        {
+          "name": "AWS Distro for OpenTelemetry (Preview)",
+          "ref": "https://aws.amazon.com/otel/",
+          "icon": "Arch_AWS-Distro-for-OpenTelemetry_64.png"
+        },
+        {
+          "name": "Amazon Managed Service for Grafana (Preview)",
+          "ref": "https://aws.amazon.com/grafana/",
+          "icon": "Arch_Amazon-Managed-Service-for-Grafana_64.png"
+        },
+        {
+          "name": "Amazon Managed Service for Prometheus (Preview)",
+          "ref": "https://aws.amazon.com/prometheus/",
+          "icon": "Arch_Amazon-Managed-Service-for-Prometheus_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Log Analytics",
+          "ref": "https://azure.microsoft.com/services/log-analytics/",
+          "icon": "OMS Log Analytics.png"
+        },
+        {
+          "name": "Azure portal",
+          "ref": "https://portal.azure.com/#",
+          "icon": "Azure Management Portal.png"
+        },
+        {
+          "name": "Application Insights",
+          "ref": "https://azure.microsoft.com/services/application-insights/",
+          "icon": "Azure Application Insights.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google StackDriver",
+          "ref": "https://cloud.google.com/stackdriver/",
+          "icon": "Stackdriver.png"
+        },
+        {
+          "name": "Monitoring",
+          "ref": "https://cloud.google.com/monitoring/",
+          "icon": "Monitoring.png"
+        },
+        {
+          "name": "Logging",
+          "ref": "https://cloud.google.com/logging/",
+          "icon": "Logging.png"
+        },
+        {
+          "name": "Error Reporting",
+          "ref": "https://cloud.google.com/error-reporting/",
+          "icon": "Error-Reporting.png"
+        },
+        {
+          "name": "Trace",
+          "ref": "https://cloud.google.com/trace/",
+          "icon": "Trace.png"
+        },
+        {
+          "name": "Debugger",
+          "ref": "https://cloud.google.com/debugger/",
+          "icon": "Debugger.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Monitoring",
+          "ref": "https://cloud.ibm.com/catalog/services/monitoring",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud Log Analysis with LogDNA",
+          "ref": "https://www.ibm.com/cloud/log-analysis",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud Activity Tracker with LogDNA",
+          "ref": "https://www.ibm.com/cloud/blog/track-your-cloud-activities-using-ibm-cloud-activity-tracker-with-logdna",
+          "icon": "ibmcloud.png"
+        },
+        {
+          "name": "IBM Cloud Monitoring with Sysdig",
+          "ref": "https://www.ibm.com/cloud/sysdig",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Logging",
+          "ref": "https://www.oracle.com/devops/logging/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Logging Analytics",
+          "ref": "https://www.oracle.com/manageability/logging-analytics/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Cloud Infrastructure Monitoring",
+          "ref": "https://www.oracle.com/devops/monitoring/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Application Performance Monitoring (limited availability)",
+          "ref": null,
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Oracle Service Connector Hub",
+          "ref": "https://www.oracle.com/devops/service-connector-hub/",
+          "icon": "oracle.png"
+        },
+        {
+          "name": "Management Cloud",
+          "ref": null,
+          "icon": "AppPerfMonitoring.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "CloudMonitor",
+          "ref": "https://www.alibabacloud.com/product/cloud-monitor",
+          "icon": "CloudMonitor.png"
+        },
+        {
+          "name": "ActionTrail",
+          "ref": "https://www.alibabacloud.com/product/actiontrail",
+          "icon": "CloudMonitor.png"
+        },
+        {
+          "name": "Application Real-Time Monitoring Service",
+          "ref": "https://www.alibabacloud.com/product/arms",
+          "icon": "CloudMonitor.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Log Tank Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/lts.html",
+          "icon": "lts.png"
+        },
+        {
+          "name": "Application Operations Management",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/aom.html",
+          "icon": "aom.png"
+        },
+        {
+          "name": "Cloud Eye",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ces.html",
+          "icon": "ces.png"
+        },
+        {
+          "name": "Cloud Trace Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/cts.html",
+          "icon": "cts.png"
+        }
+      ]
+    }
+  ]
+}

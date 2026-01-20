@@ -1,0 +1,74 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Customer Identity and Access Management",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Cognito",
+          "ref": "https://aws.amazon.com/cognito/",
+          "icon": "Arch_Amazon-Cognito_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Active Directory B2C",
+          "ref": "https://azure.microsoft.com/en-us/services/active-directory/external-identities/b2c/",
+          "icon": "Azure SDK.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Firebase Authentication",
+          "ref": "https://firebase.google.com/docs/auth",
+          "icon": "Blue-Hexagon.png"
+        },
+        {
+          "name": "Identity Platform",
+          "ref": "https://cloud.google.com/identity-platform",
+          "icon": "Cloud-IAM.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "App ID",
+          "ref": "https://cloud.ibm.com/catalog/services/app-id#about",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": null
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": null
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "IAM Identity Center",
+          "ref": "https://support.huaweicloud.com/intl/en-us/productdesc-identitycenter/iic_01_0002.html",
+          "icon": "iam.png"
+        }
+      ]
+    }
+  ]
+}

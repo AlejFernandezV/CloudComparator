@@ -1,0 +1,74 @@
+{
+  "category": "Compute",
+  "subcategory": "Virtual Private Servers",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Lightsail",
+          "ref": "https://amazonlightsail.com/",
+          "icon": "Arch_Amazon-Lightsail_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure App Service Environment",
+          "ref": "https://docs.microsoft.com/azure/app-service-web/app-service-app-service-environment-intro",
+          "icon": "Azure App Service - Web App (was Websites).png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Classic Virtual Server",
+          "ref": "https://cloud.ibm.com/docs/vsi?topic=virtual-servers-about-public-virtual-servers",
+          "icon": "virtual-server.png"
+        },
+        {
+          "name": "Virtual Server for VPC",
+          "ref": "https://cloud.ibm.com/docs/vpc-on-classic-vsi?topic=vpc-on-classic-vsi-getting-started",
+          "icon": "virtual-server.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Simple Application Server",
+          "ref": "https://www.alibabacloud.com/product/swas#product-details",
+          "icon": "alibaba.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Elastic Cloud Server",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ecs.html",
+          "icon": "ecs.png"
+        }
+      ]
+    }
+  ]
+}

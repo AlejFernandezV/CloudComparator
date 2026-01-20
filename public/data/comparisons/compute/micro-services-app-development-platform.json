@@ -1,0 +1,89 @@
+{
+  "category": "Compute",
+  "subcategory": "Micro Services App Development Platform",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Lambda",
+          "ref": "https://aws.amazon.com/lambda/",
+          "icon": "Arch_AWS-Lambda_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Service Fabric",
+          "ref": "https://azure.microsoft.com/services/service-fabric/",
+          "icon": "Azure Service Fabric.png"
+        },
+        {
+          "name": "Azure Functions",
+          "ref": "https://azure.microsoft.com/services/functions/",
+          "icon": "Azure Functions.png"
+        },
+        {
+          "name": "Event Grid",
+          "ref": "https://azure.microsoft.com/services/event-grid/",
+          "icon": "Azure Event Grid.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Google Cloud Functions",
+          "ref": "https://cloud.google.com/functions/",
+          "icon": "Cloud-Functions.png"
+        },
+        {
+          "name": "EventArc",
+          "ref": "https://cloud.google.com/eventarc",
+          "icon": "Eventarc.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "IBM Cloud Code Engine",
+          "ref": "https://cloud.ibm.com/codeengine",
+          "icon": "codeEngineBright.svg"
+        },
+        {
+          "name": "IBM Cloud Functions",
+          "ref": "https://www.ibm.com/cloud/functions",
+          "icon": "ibm-cloud-functions.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Functions",
+          "ref": "https://www.oracle.com/cloud/cloud-native/functions/",
+          "icon": "functions.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Function Compute",
+          "ref": "https://www.alibabacloud.com/product/function-compute",
+          "icon": "ecs.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "FunctionGraph",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/functiongraph.html",
+          "icon": "functiongraph.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "category": "Storage",
+  "subcategory": "Object Storage",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "Amazon Simple Storage Service (S3)",
+          "ref": "https://aws.amazon.com/documentation/s3/",
+          "icon": "Arch_Amazon-Simple-Storage-Service_64.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "Azure Blob Storage",
+          "ref": "https://azure.microsoft.com/services/storage/blobs/",
+          "icon": "Azure Storage - Blob.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": "Cloud Storage",
+          "ref": "https://cloud.google.com/storage/",
+          "icon": "Cloud-Storage.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Cloud Object Storage",
+          "ref": "https://cloud.ibm.com/docs/services/cloud-object-storage?topic=cloud-object-storage-about-ibm-cloud-object-storage",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": "Oracle Cloud Infrastructure Object Storage",
+          "ref": "https://www.oracle.com/cloud/storage/object-storage.html",
+          "icon": "buckets.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "Object Storage Service",
+          "ref": "https://www.alibabacloud.com/product/oss",
+          "icon": "OSS.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Object Storage Service",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/obs.html",
+          "icon": "obs.png"
+        }
+      ]
+    }
+  ]
+}

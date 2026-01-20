@@ -1,0 +1,69 @@
+{
+  "category": "Security, Identity & Compliance",
+  "subcategory": "Secured Socket Layer (SSL) Certificates",
+  "services": [
+    {
+      "aws": [
+        {
+          "name": "AWS Certificate Manager",
+          "ref": "https://aws.amazon.com/certificate-manager/",
+          "icon": "Security-Identity_ACM_certificate-manager.png"
+        }
+      ]
+    },
+    {
+      "azure": [
+        {
+          "name": "App Service Certificate",
+          "ref": "https://azure.microsoft.com/updates/introducing-app-service-certificates/",
+          "icon": "Azure App Service.png"
+        }
+      ]
+    },
+    {
+      "google": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "ibm": [
+        {
+          "name": "Secrets Manager",
+          "ref": "https://cloud.ibm.com/catalog/services/secrets-manager",
+          "icon": "ibmcloud.png"
+        }
+      ]
+    },
+    {
+      "oracle": [
+        {
+          "name": null,
+          "ref": null,
+          "icon": "none.png"
+        }
+      ]
+    },
+    {
+      "alibaba": [
+        {
+          "name": "SSL Certificates",
+          "ref": "https://www.alibabacloud.com/product/certificates",
+          "icon": "SSL.png"
+        }
+      ]
+    },
+    {
+      "huawei": [
+        {
+          "name": "Cloud Certificate Manager",
+          "ref": "https://www.huaweicloud.com/intl/en-us/product/ccm.html",
+          "icon": "ssl.png"
+        }
+      ]
+    }
+  ]
+}
